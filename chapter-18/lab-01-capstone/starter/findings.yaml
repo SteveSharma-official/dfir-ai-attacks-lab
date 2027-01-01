@@ -1,0 +1,69 @@
+# Capstone findings. state: claimed | recorded | corroborated | contradicted | unknown
+# exhibits: ids such as E03 or E03:103124
+findings:
+  F01:  # How was the supplier account first obtained? (answer: mfa-reset | password | unknown)
+    answer: ""
+    state: ""
+    exhibits: []
+    limits: ""
+  F02:  # Was the voice on the 4 March call synthetic? (synthetic | human | not-established)
+    answer: ""
+    state: ""
+    exhibits: []
+    limits: ""
+  F03:  # Highest rung of the automation ladder for the PRE01 session (A1 to A5)
+    answer: "A3"   # carried over from Lab 2.1: recheck it
+    state: ""
+    exhibits: []
+    limits: ""
+  F04:  # Source address of the directory replication
+    answer: ""
+    state: ""
+    exhibits: []
+    limits: ""
+  F05:  # Data staged, in GB
+    answer: ""
+    state: ""
+    exhibits: []
+    limits: ""
+  F06:  # Data shown leaving the network, in GB
+    answer: ""
+    state: ""
+    exhibits: []
+    limits: ""
+  F07:  # Real patient records in the extract (number)
+    answer: ""
+    state: ""
+    exhibits: []
+    limits: ""
+  F08:  # Patient records read from storage (number or unknown)
+    answer: ""
+    state: ""
+    exhibits: []
+    limits: ""
+  F09:  # External agent says it removed its test files. How many remain?
+    answer: ""
+    state: ""
+    exhibits: []
+    limits: ""
+  F10:  # Minutes missing from the external agent trace (E14)
+    answer: ""
+    state: ""
+    exhibits: []
+    limits: ""
+  F11:  # Did ROSTER-AI write a file it should not have? (yes | no)
+    answer: ""
+    state: ""
+    exhibits: []
+    limits: ""
+  F12:  # Use of the VCHG Report Publisher secret (used | not-observed)
+    answer: ""
+    state: ""
+    exhibits: []
+    limits: ""
+  F13:  # Attacker access after the 18 March closure (observed | not-observed)
+    answer: ""
+    state: ""
+    exhibits: []
+    limits: ""
+corrections: []   # each: finding, was, now, why, date, told

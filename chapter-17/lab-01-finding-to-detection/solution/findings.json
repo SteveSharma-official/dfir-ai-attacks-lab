@@ -1,0 +1,29 @@
+{
+ "tuning": {
+  "r1_web_shell": {
+   "blind_spot": "A shell using the exact health check command line, or a changed script"
+  },
+  "r2_rc4_tickets": {
+   "blind_spot": "Fewer than four services, slow requests, or AES tickets"
+  },
+  "r3_replication": {
+   "blind_spot": "Replication using the excluded synchronisation account"
+  }
+ },
+ "metrics": {
+  "incidents": 8,
+  "onset_known": 5,
+  "onset_unknown": 3,
+  "median_detect_hours": 1.2
+ },
+ "investment": {
+  "change": "Forward server and identity logs centrally and keep them searchable for 12 months",
+  "behaviours": [
+   "every logged behaviour in registers/coverage.csv"
+  ],
+  "evidence": [
+   "registers/coverage.csv"
+  ],
+  "proof_of_completion": "Monthly query returns an event at least 365 days old from each source"
+ }
+}

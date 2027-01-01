@@ -1,0 +1,7 @@
+time_utc,destination,bytes_out
+2027-02-01T12:05:00Z,backup.vchg.example,4210000000
+2027-02-02T12:05:00Z,backup.vchg.example,4220000000
+2027-02-03T12:05:00Z,backup.vchg.example,4220000000
+2027-02-02T14:41:00Z,files.unknown.example,940000000
+2027-02-02T14:58:00Z,files.unknown.example,710000000
+2027-02-03T01:10:00Z,updates.vendor.example,40000000

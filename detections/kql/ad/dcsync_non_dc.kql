@@ -1,0 +1,3 @@
+// Generated from detections/sigma/ad/dcsync_non_dc.yml with requirements-kql.txt. Do not edit by hand.
+SecurityEvent
+| where (Channel =~ "Security" and EventID == 4662 and (Properties contains "1131f6aa-9c07-11d1-f79f-00c04fc2dcd2" or Properties contains "1131f6ad-9c07-11d1-f79f-00c04fc2dcd2")) and (not(SubjectUserName endswith "$"))

@@ -1,0 +1,1 @@
+FS02 clock observed 7 minutes fast against the reference clock.

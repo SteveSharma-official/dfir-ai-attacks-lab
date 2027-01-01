@@ -1,0 +1,19 @@
+title: Directory replication rights used by a non-machine account
+id: 6f1c2b7e-0d3a-4c5e-9f10-17a000000003
+status: experimental
+logsource:
+    product: windows
+    service: security
+detection:
+    selection:
+        EventID: 4662
+        Properties|contains:
+            - '1131f6aa-9c07-11d1-f79f-00c04fc2dcd2'
+            - '1131f6ad-9c07-11d1-f79f-00c04fc2dcd2'
+    machine:
+        SubjectUserName|endswith: '$'
+    condition: selection and not machine
+level: critical
+tags:
+    - attack.credential-access
+    - attack.t1003.006

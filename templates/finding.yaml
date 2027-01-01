@@ -1,0 +1,10 @@
+finding: F-01
+statement:
+state:                   # claimed, recorded, corroborated, contradicted, unknown
+confidence:              # high, medium or low, with the reason
+exhibits: []
+query:
+alternative_tested:
+limits:
+ai_assisted: false
+reviewer:

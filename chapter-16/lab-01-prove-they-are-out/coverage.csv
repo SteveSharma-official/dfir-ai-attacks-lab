@@ -1,0 +1,3 @@
+source,from_utc,to_utc
+user sign-ins,2027-03-01T00:00:00Z,2027-03-24T13:00:00Z
+service principal sign-ins,2027-03-01T00:00:00Z,2027-03-24T13:00:00Z

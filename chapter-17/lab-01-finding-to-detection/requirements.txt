@@ -1,0 +1,2 @@
+pySigma==2.6.0
+pySigma-backend-sqlite==2.4.0

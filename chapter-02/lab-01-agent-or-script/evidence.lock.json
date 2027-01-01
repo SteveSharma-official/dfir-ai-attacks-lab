@@ -1,0 +1,9 @@
+{
+  "dataset": "DS-02",
+  "files": {
+    "app.bundle.js": "ed07ae0e4019fd27a37e991dc0371cbd29b2b38248c3e2f63741bbea6bc3b0db",
+    "log-a.log": "b9c99a9f8065995e3d712c55b97f4e3c2dbd3ebb112dba63a3815f31d705914c",
+    "log-b.log": "7cf5c85591547d9953106bc025fbd0447b66e096e2f9fa31781ab5fc7a638f7b",
+    "log-c.log": "b16aebe0483d920c3e596be21505b25be3f6ff1a05077e0b95e2764ca8a3ae2a"
+  }
+}

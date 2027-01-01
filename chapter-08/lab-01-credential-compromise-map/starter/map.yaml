@@ -1,0 +1,18 @@
+# Credential-compromise map. state: used | accessed | exposed | unknown
+# exhibits: list of file:EventRecordID, for example dc01-security:100123, or a note line.
+accounts:
+  r.singh:              {state: "", exhibits: [], limits: ""}
+  svc-report:           {state: "", exhibits: [], limits: ""}
+  svc-backup:           {state: "", exhibits: [], limits: ""}
+  svc-sql:              {state: "", exhibits: [], limits: ""}
+  svc-scan:             {state: "", exhibits: [], limits: ""}
+  svc-print:            {state: "", exhibits: [], limits: ""}
+  svc-pacs:             {state: "", exhibits: [], limits: ""}
+  svc-hl7:              {state: "", exhibits: [], limits: ""}
+  krbtgt:               {state: "", exhibits: [], limits: ""}
+  adm-jlee:             {state: "", exhibits: [], limits: ""}
+  adm-mpatel:           {state: "", exhibits: [], limits: ""}
+  "app: VCHG Report Publisher": {state: "", exhibits: [], limits: ""}
+dcsync_source_ip: ""
+sync_account_source_ip: ""    # fill in only if a synchronisation account appears
+rule_blind_spot: ""           # what your tuned rule would still miss

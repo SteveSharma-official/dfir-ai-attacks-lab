@@ -1,0 +1,18 @@
+{
+  "dataset": "DS-06",
+  "files": {
+    "amcache.csv": "42b36c965f6eb4a41348ade0ceedd88cdfd131abdd83b67fb321f427a60d499f",
+    "collection-notes.txt": "31cc53842f666192bd48d5f39edac6a2b36a50e2cf72ea4bf1a97e9ef89b4dc9",
+    "evtx_tool_a.csv": "b5d1eec023224d095e20a0975014554ed940d2ee4e0847fdfe09c36a3a631552",
+    "evtx_tool_b.csv": "04262160e7bbcc21953d17dfd2443c74a206891f901abfb97607f28334679963",
+    "evtx_tool_c.csv": "0683907d1059af6f3c1e18a0882cdf270f8b918933b50b8f62915a5a2a44d9fd",
+    "evtx_tool_d.csv": "2899f6232663da8109ae7dcc7e22b3da0eff9d63ff705d140f91b5114fc76adb",
+    "mem_cmdline.csv": "fcc4731438fd13042b359f04909e47fdb3eb747560e737b2dc1908f8fa9712c8",
+    "mem_info.txt": "0adc9135bb499e1bb3be6623b3e1d62a19cf0b818f2c8b9bf8812f86b55dc2ef",
+    "mem_netscan.csv": "8b197b832ed308c03622ab7f0ab4edf6eb77c6f50c4fbb29ef51da4f5ccc8d88",
+    "mem_pslist.csv": "8c33643dd9a7a99c0e0bb0c1f6cc682a37585755ec75144eb9febdc86cdcfdcb",
+    "mem_psscan.csv": "20373ec136a25d8782f525109475017479a0595e0501c14f799007c584fdf4b9",
+    "mft_extract.csv": "96df1e3371e3aa4364787aa6596652c03fdaf51fe41d07b417bc691b168124e9",
+    "prefetch.csv": "806168d407fbd4830558431ccdb9dc5566ff52e6a30f03ac12bf7332c820bdc0"
+  }
+}

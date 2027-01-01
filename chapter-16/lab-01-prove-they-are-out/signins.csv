@@ -1,0 +1,8 @@
+time_utc,principal,key_id,result,source_ip
+2027-03-11T02:00:00Z,Payroll Export,k-11aa,success,198.51.100.10
+2027-03-12T08:30:00Z,svc-backup,,failure,203.0.113.77
+2027-03-14T02:00:00Z,Reporting Gateway,k-52c0,success,198.51.100.11
+2027-03-16T11:05:00Z,Brindlecourt supplier account,,failure,203.0.113.77
+2027-03-18T02:00:00Z,Payroll Export,k-11aa,success,198.51.100.10
+2027-03-20T17:50:00Z,ReportSync Connector,k-7f3a,success,203.0.113.88
+2027-03-23T02:00:00Z,Reporting Gateway,k-52c0,success,198.51.100.11

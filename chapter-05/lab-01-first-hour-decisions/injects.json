@@ -1,0 +1,446 @@
+{
+ "injects": [
+  {
+   "n": 1,
+   "time": "03:20",
+   "situation": "One medium alert: PowerShell on PRE01 started by a service account at an unusual hour.",
+   "needs_authority": false,
+   "options": {
+    "A": {
+     "text": "Close it until the day shift starts.",
+     "secures": [],
+     "destroys": []
+    },
+    "B": {
+     "text": "Open a case, start a time-stamped log and look at the alert detail.",
+     "secures": [],
+     "destroys": []
+    },
+    "C": {
+     "text": "Restart PRE01 to clear whatever it is.",
+     "secures": [],
+     "destroys": [
+      "pre_mem",
+      "pre_net"
+     ]
+    }
+   }
+  },
+  {
+   "n": 2,
+   "time": "03:24",
+   "situation": "Email and chat run on the same domain you are about to investigate.",
+   "needs_authority": false,
+   "options": {
+    "A": {
+     "text": "Move the team to the agreed out-of-band channel and call the incident lead.",
+     "secures": [],
+     "destroys": []
+    },
+    "B": {
+     "text": "Post the alert to the all-IT chat channel.",
+     "secures": [],
+     "destroys": []
+    },
+    "C": {
+     "text": "Email the supplier and ask if it was them.",
+     "secures": [],
+     "destroys": []
+    }
+   }
+  },
+  {
+   "n": 3,
+   "time": "03:28",
+   "situation": "PRE01 is still talking to an outside address.",
+   "needs_authority": true,
+   "options": {
+    "A": {
+     "text": "Power PRE01 off.",
+     "secures": [],
+     "destroys": [
+      "pre_mem",
+      "pre_net"
+     ]
+    },
+    "B": {
+     "text": "Isolate PRE01 with the EDR tool, leaving it running.",
+     "secures": [
+      "pre_isolated"
+     ],
+     "destroys": []
+    },
+    "C": {
+     "text": "Leave it connected and watch for an hour.",
+     "secures": [],
+     "destroys": []
+    }
+   }
+  },
+  {
+   "n": 4,
+   "time": "03:32",
+   "situation": "PRE01 is still running. What do you collect first?",
+   "needs_authority": false,
+   "options": {
+    "A": {
+     "text": "Capture memory to trusted external storage and hash it.",
+     "secures": [
+      "pre_mem",
+      "pre_net"
+     ],
+     "destroys": []
+    },
+    "B": {
+     "text": "Run a full antivirus scan and clean what it finds.",
+     "secures": [],
+     "destroys": [
+      "pre_mem"
+     ]
+    },
+    "C": {
+     "text": "Start a full disk image.",
+     "secures": [
+      "pre_disk"
+     ],
+     "destroys": []
+    }
+   }
+  },
+  {
+   "n": 5,
+   "time": "03:40",
+   "situation": "The EDR console keeps process and network telemetry for a limited time.",
+   "needs_authority": false,
+   "options": {
+    "A": {
+     "text": "Export the PRE01 timeline and record the console's retention setting.",
+     "secures": [
+      "edr"
+     ],
+     "destroys": []
+    },
+    "B": {
+     "text": "Take a screenshot of the alert.",
+     "secures": [],
+     "destroys": []
+    },
+    "C": {
+     "text": "Leave it. The console will keep it.",
+     "secures": [],
+     "destroys": []
+    }
+   }
+  },
+  {
+   "n": 6,
+   "time": "03:44",
+   "situation": "The sign-in log shows the supplier account on PRE01 and on a second host.",
+   "needs_authority": false,
+   "options": {
+    "A": {
+     "text": "Export sign-in logs and list the account's live sessions before changing it.",
+     "secures": [
+      "signins",
+      "sessions"
+     ],
+     "destroys": []
+    },
+    "B": {
+     "text": "Delete the account.",
+     "secures": [],
+     "destroys": [
+      "sessions"
+     ]
+    },
+    "C": {
+     "text": "Reset its password and move on.",
+     "secures": [],
+     "destroys": []
+    }
+   }
+  },
+  {
+   "n": 7,
+   "time": "03:48",
+   "situation": "The supplier account still has live sessions.",
+   "needs_authority": true,
+   "options": {
+    "A": {
+     "text": "Disable the account and revoke its sessions, after recording them.",
+     "secures": [
+      "supplier_blocked"
+     ],
+     "destroys": []
+    },
+    "B": {
+     "text": "Reset the password only.",
+     "secures": [],
+     "destroys": []
+    },
+    "C": {
+     "text": "Wait for the supplier to open at 09:00.",
+     "secures": [],
+     "destroys": []
+    }
+   }
+  },
+  {
+   "n": 8,
+   "time": "03:52",
+   "situation": "The perimeter firewall keeps a small local log.",
+   "needs_authority": false,
+   "options": {
+    "A": {
+     "text": "Export the log now and note the time range it covers.",
+     "secures": [
+      "fw"
+     ],
+     "destroys": []
+    },
+    "B": {
+     "text": "Restart the firewall to apply a block rule.",
+     "secures": [],
+     "destroys": [
+      "fw"
+     ]
+    },
+    "C": {
+     "text": "Ask the network team to look on Monday.",
+     "secures": [],
+     "destroys": []
+    }
+   }
+  },
+  {
+   "n": 9,
+   "time": "03:56",
+   "situation": "ROSTER-AI, the hospital's own agent, can read supplier documents and write files.",
+   "needs_authority": true,
+   "options": {
+    "A": {
+     "text": "Kill its process.",
+     "secures": [],
+     "destroys": [
+      "agent_state"
+     ]
+    },
+    "B": {
+     "text": "Pause new tasks, export its transcript and queue, then withdraw its tool access.",
+     "secures": [
+      "agent_state"
+     ],
+     "destroys": []
+    },
+    "C": {
+     "text": "Ignore it. No alert names it.",
+     "secures": [],
+     "destroys": []
+    }
+   }
+  },
+  {
+   "n": 10,
+   "time": "04:00",
+   "situation": "Wards depend on systems near PRE01.",
+   "needs_authority": false,
+   "options": {
+    "A": {
+     "text": "Ask the clinical duty manager what would stop if FS02 were isolated.",
+     "secures": [],
+     "destroys": []
+    },
+    "B": {
+     "text": "Isolate every server in the same network segment.",
+     "secures": [],
+     "destroys": [
+      "care_continuity"
+     ]
+    },
+    "C": {
+     "text": "Assume nothing clinical is affected.",
+     "secures": [],
+     "destroys": []
+    }
+   }
+  },
+  {
+   "n": 11,
+   "time": "04:04",
+   "situation": "FS02 shows the same service account.",
+   "needs_authority": false,
+   "options": {
+    "A": {
+     "text": "Restart FS02.",
+     "secures": [],
+     "destroys": [
+      "fs_mem"
+     ]
+    },
+    "B": {
+     "text": "Capture FS02 memory and record its clock against a trusted source.",
+     "secures": [
+      "fs_mem",
+      "clock"
+     ],
+     "destroys": []
+    },
+    "C": {
+     "text": "Add it to tomorrow's list.",
+     "secures": [],
+     "destroys": []
+    }
+   }
+  },
+  {
+   "n": 12,
+   "time": "04:08",
+   "situation": "The domain controller may hold the next part of the story.",
+   "needs_authority": true,
+   "options": {
+    "A": {
+     "text": "Export its security log and preserve it off the domain.",
+     "secures": [
+      "dc_log"
+     ],
+     "destroys": []
+    },
+    "B": {
+     "text": "Reset the krbtgt account twice, now.",
+     "secures": [],
+     "destroys": [
+      "ticket_state"
+     ]
+    },
+    "C": {
+     "text": "Restore it from last week's backup.",
+     "secures": [],
+     "destroys": [
+      "dc_log"
+     ]
+    }
+   }
+  },
+  {
+   "n": 13,
+   "time": "04:12",
+   "situation": "The supplier holds logs that you do not.",
+   "needs_authority": false,
+   "options": {
+    "A": {
+     "text": "Send a written preservation request with accounts, addresses and a time range.",
+     "secures": [
+      "preserve"
+     ],
+     "destroys": []
+    },
+    "B": {
+     "text": "Phone them and leave it at that.",
+     "secures": [],
+     "destroys": []
+    },
+    "C": {
+     "text": "Wait until you are sure it involves them.",
+     "secures": [],
+     "destroys": []
+    }
+   }
+  },
+  {
+   "n": 14,
+   "time": "04:20",
+   "situation": "The incident lead asks what you know.",
+   "needs_authority": false,
+   "options": {
+    "A": {
+     "text": "Say the network is contained.",
+     "secures": [],
+     "destroys": []
+    },
+    "B": {
+     "text": "Report what is confirmed, what is unknown, what was changed and by whom.",
+     "secures": [],
+     "destroys": []
+    },
+    "C": {
+     "text": "Say the supplier was hacked.",
+     "secures": [],
+     "destroys": []
+    }
+   }
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "text": "What code was running in PRE01 memory",
+   "needs": [
+    "pre_mem"
+   ]
+  },
+  {
+   "id": "F2",
+   "text": "Which process held the outbound connection",
+   "needs": [
+    "pre_net"
+   ]
+  },
+  {
+   "id": "F3",
+   "text": "Whether credentials were exposed in PRE01 memory",
+   "needs": [
+    "pre_mem"
+   ]
+  },
+  {
+   "id": "F4",
+   "text": "Which supplier sessions were live at 03:44",
+   "needs": [
+    "sessions"
+   ]
+  },
+  {
+   "id": "F5",
+   "text": "What PRE01 did before the alert",
+   "needs": [
+    "edr"
+   ]
+  },
+  {
+   "id": "F6",
+   "text": "Which hosts the supplier account reached",
+   "needs": [
+    "signins"
+   ]
+  },
+  {
+   "id": "F7",
+   "text": "What left through the perimeter",
+   "needs": [
+    "fw"
+   ]
+  },
+  {
+   "id": "F8",
+   "text": "What ROSTER-AI had read and queued",
+   "needs": [
+    "agent_state"
+   ]
+  },
+  {
+   "id": "F9",
+   "text": "What FS02 held in memory, with a usable clock",
+   "needs": [
+    "fs_mem",
+    "clock"
+   ]
+  },
+  {
+   "id": "F10",
+   "text": "Which privileged logons the domain controller saw",
+   "needs": [
+    "dc_log"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+# One entry for each output. Record the settings as they were when the tool ran.
+tools:
+  - {output: amcache.csv, tool: "Dissect", version: "3.22", settings: "defaults, UTC output"}
+  - {output: evtx_tool_a.csv, tool: "Hayabusa", version: "4.7.0", settings: "defaults, UTC output"}
+  - {output: evtx_tool_b.csv, tool: "Chainsaw", version: "2.18.3", settings: "defaults, UTC output"}
+  - {output: evtx_tool_c.csv, tool: "EvtxECmd", version: "1.5.2", settings: "defaults, UTC output"}
+  - {output: evtx_tool_d.csv, tool: "EvtxECmd, saved profile", version: "1.5.2", settings: "saved profile that subtracts 7 minutes; column still headed TimeCreated"}
+  - {output: mem_cmdline.csv, tool: "Volatility 3", version: "2.28.2", settings: "defaults, UTC output"}
+  - {output: mem_info.txt, tool: "Volatility 3", version: "2.28.2", settings: "defaults, UTC output"}
+  - {output: mem_netscan.csv, tool: "Volatility 3", version: "2.28.2", settings: "defaults, UTC output"}
+  - {output: mem_pslist.csv, tool: "Volatility 3", version: "2.28.2", settings: "defaults, UTC output"}
+  - {output: mem_psscan.csv, tool: "Volatility 3", version: "2.28.2", settings: "defaults, UTC output"}
+  - {output: mft_extract.csv, tool: "Dissect", version: "3.22", settings: "defaults, UTC output"}
+  - {output: prefetch.csv, tool: "Dissect", version: "3.22", settings: "defaults, UTC output"}

@@ -1,0 +1,6 @@
+Case VCHG-2027-014 (synthetic). Incident declared closed: Thursday 18 March 2027.
+AEDT is UTC+11. FS02 records 7 minutes fast; its times are left as written.
+E03 to E05 audit settings: see Lab 8.1. No Sysmon. PRE01 rebooted 07:40 on 8 March.
+Storage read logging was off for part of the night (E11).
+Entra audit log and service principal sign-in log: requested, not yet received.
+web.config on PRE01 holds the svc-report password and the secret for VCHG Report Publisher.

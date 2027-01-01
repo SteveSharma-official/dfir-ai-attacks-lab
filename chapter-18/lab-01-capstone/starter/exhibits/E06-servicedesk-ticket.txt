@@ -1,0 +1,7 @@
+Ticket INC-40817   Thursday 4 March 2027   (times AEDT)
+14:12  Inbound call. Caller states: engineer at Brindlecourt, new phone, cannot approve sign-in.
+14:15  Caller quotes an existing ticket number and the engineer's preferred name.
+14:19  Officer resets MFA registration for r.singh@brindlecourt.example. No call-back made.
+14:24  Closed. Note: 'caller verified'.
+Telephony: call from a number not on the supplier's contact record. Duration 6 min 51 s.
+Audio: the queue records calls; this recording was kept. No analysis has been commissioned.

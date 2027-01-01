@@ -1,0 +1,4 @@
+time,principal,source,result,note
+2027-03-08T02:07:14+11:00,r.singh,198.51.100.23,success,MFA satisfied
+2027-03-08T02:14:03+11:00,svc-report,PRE01,success,service logon
+2027-03-09T10:04:28+11:00,roster-manager,10.20.4.18,success,opened ROSTER-AI

@@ -1,0 +1,4 @@
+time,call_id,tool,principal,outcome
+2027-03-09T10:05:02+11:00,r-01,read_document,svc-rosterai,success
+2027-03-09T10:05:20+11:00,r-02,write_file,svc-rosterai,success
+2027-03-09T10:05:35+11:00,r-03,write_file,svc-rosterai,success

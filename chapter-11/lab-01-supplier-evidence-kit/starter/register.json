@@ -1,0 +1,47 @@
+{
+ "assertions": {
+  "A1": {
+   "state": "",
+   "exhibits": []
+  },
+  "A2": {
+   "state": "",
+   "exhibits": []
+  },
+  "A3": {
+   "state": "",
+   "exhibits": []
+  },
+  "A4": {
+   "state": "",
+   "exhibits": []
+  },
+  "A5": {
+   "state": "",
+   "exhibits": []
+  },
+  "A6": {
+   "state": "",
+   "exhibits": []
+  },
+  "A7": {
+   "state": "",
+   "exhibits": []
+  }
+ },
+ "notice": {
+  "sent_aedt": "",
+  "period_from": "",
+  "systems": [],
+  "suspend_deletion": false,
+  "native_format": false,
+  "sha256": false,
+  "state_time_zone": false,
+  "contact": "",
+  "reply_by_aedt": ""
+ },
+ "classification": {
+  "night_sign_in": "",
+  "offshore_access": ""
+ }
+}

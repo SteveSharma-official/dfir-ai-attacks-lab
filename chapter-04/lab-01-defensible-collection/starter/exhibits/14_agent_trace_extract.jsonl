@@ -1,0 +1,1 @@
+{"step": 1, "kind": "tool_call", "call_id": "c-001", "tool": "read_file", "model": "synthetic-model", "secret_ref": "hmac-only"}

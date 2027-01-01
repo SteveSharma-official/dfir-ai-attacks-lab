@@ -1,0 +1,42 @@
+{
+  "EX-15-01": {
+    "file": "EX-15-01.csv",
+    "sha256": "db1148acff5dfecc03e220b1d704a50af64de2206b62628377e8322ca584dc60"
+  },
+  "EX-15-02": {
+    "file": "EX-15-02.csv",
+    "sha256": "85bdd45992850f48dddc63a6d8538f8c23d3a5512540ced1224fd1540cc44825"
+  },
+  "EX-15-03": {
+    "file": "EX-15-03.txt",
+    "sha256": "541fd4e7f50f099c67cc3411e8972f74d0bf80d7a2692e01b692d83ae93e3639"
+  },
+  "EX-15-04": {
+    "file": "EX-15-04.txt",
+    "sha256": "83ac13319f87584c573e132aa65e280d2e41c48c02cde2e974f7b9b64dae84e4"
+  },
+  "EX-15-05": {
+    "file": "EX-15-05.csv",
+    "sha256": "abaad9c4a69c3767e53f1f82be320d5a0702533c1d31d9d68d66108049a2d3de"
+  },
+  "EX-15-06": {
+    "file": "EX-15-06.txt",
+    "sha256": "4e707d788b3e3bd06b4c690e07b12597d9ba664422009b99e7cd8658c13311ff"
+  },
+  "EX-15-07": {
+    "file": "EX-15-07.txt",
+    "sha256": "212550442c8171476f75a7db93f7c10ce2f3613168d31817d4534032a0ebcaf0"
+  },
+  "EX-15-08": {
+    "file": "EX-15-08.csv",
+    "sha256": "784981529fe09fdf5b3b8e3795b5a3a30caa44986a956d42e8a4a2cc44d958b3"
+  },
+  "EX-15-09": {
+    "file": "EX-15-09.txt",
+    "sha256": "e2c0d42f2d38782fdfce14a39cd62876e9a7faf92a1ff68dd24c269c897b2562"
+  },
+  "EX-15-10": {
+    "file": "EX-15-10.txt",
+    "sha256": "3f6b8ef7157f516cb199055c3a263d2a7d1a1e5f0113ea07a0827c9f3dc423f2"
+  }
+}

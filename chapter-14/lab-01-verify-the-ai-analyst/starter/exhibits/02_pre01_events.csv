@@ -1,0 +1,6 @@
+time,event,object,account
+2027-03-08T02:14:12+11:00,process_start,hostname.exe,svc-report
+2027-03-08T02:14:41+11:00,file_create,D:\reports\i7.txt,svc-report
+2027-03-08T02:19:22+11:00,process_start,whoami.exe /groups,svc-report
+2027-03-08T02:22:47+11:00,process_start,net.exe group /domain,svc-report
+2027-03-08T07:40:00+11:00,system_restart,analyst reboot,analyst

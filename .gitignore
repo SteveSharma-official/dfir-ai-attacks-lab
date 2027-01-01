@@ -1,0 +1,19 @@
+*.plaso
+*.pyc
+.env
+.pytest_cache/
+.venv/
+__pycache__/
+case.duckdb*
+chapter-*/*/lab-changes/exhibits/
+chapter-09/*/traces/
+evidence/
+manifest.json
+register.lock
+seal.json
+timesketch.csv
+work/
+workspace/
+
+# Built by Lab 7.1 load.py
+*.parquet

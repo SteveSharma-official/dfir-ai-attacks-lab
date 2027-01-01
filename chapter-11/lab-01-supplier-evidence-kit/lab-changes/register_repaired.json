@@ -1,0 +1,67 @@
+{
+ "assertions": {
+  "A1": {
+   "state": "Claimed",
+   "exhibits": [
+    "E3"
+   ]
+  },
+  "A2": {
+   "state": "Claimed",
+   "exhibits": []
+  },
+  "A3": {
+   "state": "Contradicted",
+   "exhibits": [
+    "O1"
+   ]
+  },
+  "A4": {
+   "state": "Corroborated",
+   "exhibits": [
+    "E2",
+    "O1"
+   ]
+  },
+  "A5": {
+   "state": "Contradicted",
+   "exhibits": [
+    "O2",
+    "O6"
+   ]
+  },
+  "A6": {
+   "state": "Unknown",
+   "exhibits": [
+    "E4"
+   ]
+  },
+  "A7": {
+   "state": "Claimed",
+   "exhibits": [
+    "E2"
+   ]
+  }
+ },
+ "notice": {
+  "sent_aedt": "2027-03-08 11:00",
+  "period_from": "2027-01-01",
+  "systems": [
+   "gateway",
+   "identity",
+   "workspace",
+   "email",
+   "endpoint"
+  ],
+  "suspend_deletion": true,
+  "native_format": true,
+  "sha256": true,
+  "state_time_zone": true,
+  "contact": "incident lead, VCHG-2027-014",
+  "reply_by_aedt": "2027-03-08 17:00"
+ },
+ "classification": {
+  "night_sign_in": "suspected intrusion",
+  "offshore_access": "contract breach"
+ }
+}

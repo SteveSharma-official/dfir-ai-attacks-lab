@@ -1,0 +1,20 @@
+media_record:
+  exhibit: EX-12-01
+  native_sha256: ""
+  source_system: ""
+  exported_by: ""
+  exported_utc: ""
+  duration_s: ""
+  codec_and_rate: ""
+  content_credentials: ""     # trusted | valid_untrusted | invalid | none
+  detector_used: ""           # name and version, or none
+  voice_synthetic: ""
+  lawful_basis: ""
+transcript_segments_rejected: []   # start times, in seconds, of machine segments the audio does not support
+# state: claimed | recorded | corroborated | contradicted | unknown. Cite exhibits by number, for example "04".
+findings:
+  request_and_change:  {statement: "", state: "", exhibits: []}
+  caller_was_engineer: {statement: "", state: "", exhibits: []}
+  voice_synthetic:     {statement: "", state: "", exhibits: []}
+  what_it_permitted:   {statement: "", state: "", exhibits: []}
+detector_report: ""

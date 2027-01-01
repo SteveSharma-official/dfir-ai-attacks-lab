@@ -1,0 +1,17 @@
+title: RC4 service ticket requested
+id: 6f1c2b7e-0d3a-4c5e-9f10-17a000000002
+status: experimental
+logsource:
+    product: windows
+    service: security
+detection:
+    selection:
+        EventID: 4769
+        TicketEncryptionType: '0x17'
+    machine:
+        ServiceName|endswith: '$'
+    condition: selection and not machine
+level: medium
+tags:
+    - attack.credential-access
+    - attack.t1558.003

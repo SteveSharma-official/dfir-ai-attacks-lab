@@ -1,0 +1,28 @@
+{
+ "fs02_offset_seconds": {
+  "value": null,
+  "state": "",
+  "evidence": []
+ },
+ "task_created_aedt": {
+  "value": null,
+  "state": "",
+  "evidence": []
+ },
+ "gb_sent_out": {
+  "value": null,
+  "state": "",
+  "evidence": []
+ },
+ "extract_records_read": {
+  "value": null,
+  "state": "",
+  "evidence": []
+ },
+ "proxy_covers_window": {
+  "value": null,
+  "state": "",
+  "evidence": []
+ },
+ "gaps": []
+}

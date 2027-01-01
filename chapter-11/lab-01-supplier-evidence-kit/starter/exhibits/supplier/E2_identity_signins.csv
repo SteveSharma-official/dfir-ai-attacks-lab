@@ -1,0 +1,6 @@
+time_utc,user,source_ip,result,mfa
+2027-03-01T23:07:00Z,r.singh,192.0.2.44,success,yes
+2027-03-02T23:14:01Z,r.singh,192.0.2.44,success,yes
+2027-03-03T22:31:02Z,r.singh,192.0.2.44,success,yes
+2027-03-04T22:38:03Z,r.singh,192.0.2.44,success,yes
+2027-03-08T22:45:04Z,r.singh,192.0.2.44,success,yes

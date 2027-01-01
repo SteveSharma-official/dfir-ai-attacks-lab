@@ -1,0 +1,24 @@
+{
+  "files": {
+    "E01-pre01-web.log": "b16aebe0483d920c3e596be21505b25be3f6ff1a05077e0b95e2764ca8a3ae2a",
+    "E02-pre01-app.bundle.js": "ed07ae0e4019fd27a37e991dc0371cbd29b2b38248c3e2f63741bbea6bc3b0db",
+    "E03-dc01-security.jsonl": "7aa9661ceabb28febd07585d396287699a40a334695c4e3c12c367af1cec984d",
+    "E04-pre01-security.jsonl": "b0e22a0bb5d9b42ac7d151fa7880f61a4986a3d105ea8181b1a7a16580b687eb",
+    "E05-fs02-security.jsonl": "e89efdbdba9c9da1a19d6e52375443b301b9498d269a1a6b51e1a206dc40c3d3",
+    "E06-servicedesk-ticket.txt": "53f132fce0cf105c6896770590628b5cdf46616b98e4a09da6f240b6d252fdf1",
+    "E07-entra-user-signins.csv": "9bfd3ddacef781cd86c8ed723ad3e3606730a6fa37724a46b85bb22e1c148d9a",
+    "E08-fs02-archive-listing.csv": "5f1aaaf017b5d4d35f394f269a05685daadfd690f6f92b94d276983c4fb26289",
+    "E09-proxy-egress.csv": "86a5f9a09b6fa14cdb5a1f60786ab293b572cb686dc8b3ffd8916bad855ebb17",
+    "E10-storage-read-log.csv": "1ac37da63c83dbe875041f893a07338a544964da30d4255e49e6db173c58306a",
+    "E11-storage-config-changes.csv": "3ac553f5859fbaf2a365ebd1a69b7e40295db5452f5f06ea8f806b52829ac218",
+    "E12-extract-statement.txt": "8efacd9bf99dea6018d361548c2d4eed06c0984a8c505e8f922e484b14c46cd1",
+    "E13-extortion-email.txt": "c1ce458a065deca4a5fa0639776e9a83405853b921f97903a6196c9df7063f57",
+    "E14-external-agent-session.jsonl": "276103fadb74073a0d8c4baa24df5f19803807745792f4a2bb436e04f13b9508",
+    "E15-pre01-file-listing.csv": "786482cdb0182af550781f53fe9e378d131de259fe809883a6b58c43500c18d3",
+    "E16-session-provenance.txt": "70b56ca6c5fda8fdc8f731c4114162cb1164af2637e4eb77d092395baa7ae169",
+    "E17-rosterai-provider-trace.jsonl": "0a4403265a099093cc4c7a44bfe486bf31c35d4bc838278213c3f268755f8457",
+    "E18-rosterai-tool-and-file-log.csv": "03334387a92e3f885a10635568a1f981f894468984ca4fcb02db0f7971b855a1",
+    "E19-provider-reply.txt": "d14382af4fc841295469b16e582b23f30eb71d18e7b5289e9860388147aff4f3",
+    "E20-collection-notes.txt": "5f3326d40fb6118b6f1ddbcd020e84465f2b913d8e801f165add8ae7afb7733c"
+  }
+}

@@ -1,0 +1,5 @@
+time_utc,caller,ip,operation,resource,status
+2027-02-11T01:20:00Z,cloud.admin@vchg.example,10.20.50.9,storageAccounts/diagnosticSettings/write,vchgreporting,Succeeded
+2027-03-07T15:41:20Z,r.singh@brindlecourt.example,198.51.100.23,storageAccounts/listKeys/action,vchgreporting,Succeeded
+2027-03-07T15:47:00Z,r.singh@brindlecourt.example,198.51.100.23,storageAccounts/diagnosticSettings/delete,vchgreporting,Succeeded
+2027-03-07T15:58:00Z,platform policy,,storageAccounts/diagnosticSettings/write,vchgreporting,Succeeded

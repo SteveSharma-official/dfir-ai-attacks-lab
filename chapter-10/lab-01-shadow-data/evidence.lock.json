@@ -1,0 +1,13 @@
+{
+  "dataset": "DS-10",
+  "files": {
+    "01_signins.csv": "e0aa69fc0740e1639c3a32ec0785e184fa0e9bbf0e95c3531c61c6a593a1d416",
+    "02_activity_log.csv": "c4dbb763ab58c03168ec3a3b4a5f9247a16d0713930f39a6269d075cfe947eb9",
+    "03_storage_log.csv": "1ce3b41e9525e632df783c8491c35e03e1d8cb856ee918d61727d9d6ae95bd46",
+    "04_m365_audit.csv": "13b91b90ffc70ba4a68bbdfa0f0069695527e0a6c8f0b45acccd93ba92b5e1b8",
+    "05_inventory.csv": "e3dbcfcaa10a7e9eb12211e3e23f2d4c20e1facbb27672a5253b2b29d293923c",
+    "06_contents.csv": "3b9fd43ee8c181ca998477ea4a6cd0442165527d7bedaafaebb86497bc9a176f",
+    "07_match_test.csv": "d4f001d4842423c5412ac56d950617fd2e89c0352f926d66caece63560a53745",
+    "08_lineage_notes.txt": "c59d80f55f15512d7a9f27e1e5a4f16f7b364a08c52e493aeef45d675a1fa1d0"
+  }
+}

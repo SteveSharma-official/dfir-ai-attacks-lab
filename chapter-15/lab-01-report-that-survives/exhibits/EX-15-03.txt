@@ -1,0 +1,1 @@
+PRE01 extract profile. Rows: 212000. Random sample of 50 rows compared with production: 50 matched real patients.

@@ -1,0 +1,39 @@
+media_record:
+  exhibit: EX-12-01
+  native_sha256: 8dc7d4c28c4e42cb9df5e5b30ffb844da7b0b6d95c992f05d2776a17ea929c74
+  source_system: Service desk telephony platform (synthetic)
+  exported_by: Telephony administrator
+  exported_utc: "2027-03-09T01:10:00Z"
+  duration_s: 25
+  codec_and_rate: 16-bit PCM, mono, 8000 Hz
+  content_credentials: none
+  detector_used: none
+  voice_synthetic: unknown
+  lawful_basis: Notified business recording. To be confirmed by counsel.
+transcript_segments_rejected: [15.2]
+findings:
+  request_and_change:
+    statement: >
+      A caller presenting as the supplier engineer asked for a new authentication method. At 14:19:02 AEDT on
+      4 March an officer account removed the existing method, and at 14:21:40 a new one was registered from 203.0.113.77.
+    state: corroborated
+    exhibits: ["02", "03", "04"]
+  caller_was_engineer:
+    statement: >
+      The supplier's travel record places the engineer in the air during the call. We have not excluded onboard calling,
+      and the record is the supplier's own.
+    state: unknown
+    exhibits: ["07"]
+  voice_synthetic:
+    statement: We could not determine how the voice was produced, and no finding here depends on it.
+    state: unknown
+    exhibits: ["01"]
+  what_it_permitted:
+    statement: >
+      The account signed in at 02:07:14 AEDT on 8 March from 198.51.100.23 using method m-7c21, the method registered
+      after the call.
+    state: corroborated
+    exhibits: ["04", "05"]
+detector_report: >
+  A commercial detector returned 97 per cent for this recording. We have no validated error rate for it on
+  narrow-band telephone audio, and we have not relied on the score.

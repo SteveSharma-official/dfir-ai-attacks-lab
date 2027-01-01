@@ -1,0 +1,52 @@
+accounts:
+  r.singh:
+    state: used
+    exhibits: ["Entra export in Labs 7.1 and 11.1: sign-in at 02:07:14 AEDT"]
+    limits: Shows the account signed in. It does not show who was at the keyboard.
+  svc-report:
+    state: used
+    exhibits: ["dc01-security:103116", "dc01-security:103117"]
+    limits: Kerberos requests from PRE01. PRE01 also uses this account normally.
+  svc-backup:
+    state: used
+    exhibits: ["dc01-security:103124", "dc01-security:103125", "fs02-security:100001"]
+    limits: How its secret was obtained is not shown. Cracking is one explanation.
+  svc-sql:
+    state: accessed
+    exhibits: ["dc01-security:103117"]
+    limits: A ticket was issued. No record shows it was cracked or used.
+  svc-scan:
+    state: accessed
+    exhibits: ["dc01-security:103119"]
+    limits: A ticket was issued. No record shows it was cracked or used.
+  svc-print:
+    state: accessed
+    exhibits: ["dc01-security:103120"]
+    limits: A ticket was issued. No record shows it was cracked or used.
+  svc-pacs:
+    state: accessed
+    exhibits: ["dc01-security:103121"]
+    limits: A ticket was issued. No record shows it was cracked or used.
+  svc-hl7:
+    state: accessed
+    exhibits: ["dc01-security:103122"]
+    limits: A ticket was issued. No record shows it was cracked or used.
+  krbtgt:
+    state: exposed
+    exhibits: ["dc01-security:103126"]
+    limits: Replication rights were exercised. The event does not list objects returned.
+  adm-jlee:
+    state: exposed
+    exhibits: ["dc01-security:103126"]
+    limits: Same limit as krbtgt. Its own sign-in that hour came from a usual workstation.
+  adm-mpatel:
+    state: unknown
+    exhibits: ["pre01-security:100001"]
+    limits: Signed in to PRE01 on 5 March. No LSASS auditing, and memory was lost.
+  "app: VCHG Report Publisher":
+    state: accessed
+    exhibits: ["pre01-security:100002"]
+    limits: The file holding the secret was read. Service principal logs are not yet exported.
+dcsync_source_ip: 10.20.30.21
+sync_account_source_ip: ""
+rule_blind_spot: Replication by an excluded domain controller or sync account, if an attacker takes over that account or host.

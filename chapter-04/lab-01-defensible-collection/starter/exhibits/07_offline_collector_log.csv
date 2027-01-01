@@ -1,0 +1,26 @@
+host,method
+SRV-APP23,offline collector
+SRV-GEN017,offline collector
+SRV-GEN029,offline collector
+SRV-GEN032,offline collector
+SRV-GEN040,offline collector
+SRV-ID04,offline collector
+WS-0002,offline collector
+WS-0009,offline collector
+WS-0015,offline collector
+WS-0023,offline collector
+WS-0041,offline collector
+WS-0117,offline collector
+WS-0133,offline collector
+WS-0142,offline collector
+WS-0177,offline collector
+WS-0183,offline collector
+WS-0212,offline collector
+WS-0216,offline collector
+WS-0230,offline collector
+WS-0262,offline collector
+WS-0266,offline collector
+WS-0333,offline collector
+WS-0336,offline collector
+WS-ADM028,offline collector
+WS-ADM037,offline collector

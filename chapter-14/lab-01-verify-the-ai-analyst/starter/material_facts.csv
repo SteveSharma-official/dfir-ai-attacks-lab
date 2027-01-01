@@ -1,0 +1,9 @@
+fact,covered_by
+Supplier account sign-in,
+svc-report service logon on PRE01,
+File created on PRE01,
+Extract read call with logging off,
+11-minute provider trace gap,
+FS02 clock offset,
+30 hosts not found,
+ROSTER-AI off-task write,

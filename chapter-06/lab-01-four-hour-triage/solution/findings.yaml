@@ -1,0 +1,47 @@
+findings:
+  - finding: F-06-01
+    statement: FS02 recorded a network logon by svc-backup from 10.20.30.21, four seconds before the task was created.
+    state: recorded
+    exhibits: [evtx_tool_a, evtx_tool_c]
+    query: EventId 4624, RecordId 100001
+    time_recorded_utc: "2027-03-07T15:44:58"
+    time_corrected_utc: "2027-03-07T15:37:58"
+    alternative_tested: Two parser families read the same record. That tests the parsing, not the event.
+    limits: One source, FS02's own log. The domain controller log is still to be compared. No person is identified.
+    ai_assisted: false
+  - finding: F-06-02
+    statement: At capture, memory held a PowerShell process started by the Task Scheduler service, running C:\ProgramData\idx.ps1.
+    state: corroborated
+    exhibits: [mem_pslist, mem_cmdline, prefetch]
+    query: PID 4980, parent 1204
+    time_recorded_utc: "2027-03-07T15:45:04"
+    time_corrected_utc: "2027-03-07T15:38:04"
+    alternative_tested: A standard maintenance script. No approved task of this name was found in the build record.
+    limits: The content of idx.ps1 is not in this pack.
+    ai_assisted: false
+  - finding: F-06-03
+    statement: 7z.exe was executed once, started by the PowerShell process, and had ended before the capture.
+    state: corroborated
+    exhibits: [mem_psscan, prefetch, mft_extract]
+    query: PID 6124 in psscan; 7Z.EXE in prefetch
+    time_recorded_utc: "2027-03-07T15:55:00"
+    time_corrected_utc: "2027-03-07T15:48:00"
+    alternative_tested: An administrator's archive job. Nobody has claimed one, and the parent process is the task's.
+    limits: Its command line was not recovered, so its input is inferred from the archive parts.
+    ai_assisted: false
+  - finding: F-06-04
+    statement: rclone.exe was present in C:\ProgramData\sync. This pack does not show execution.
+    state: recorded
+    exhibits: [amcache]
+    query: Path contains rclone
+    alternative_tested: A copied but unused tool. No prefetch entry and no process were found.
+    limits: Absence from prefetch and memory does not prove that it never started.
+    ai_assisted: false
+  - finding: F-06-05
+    statement: FS02 cannot show whether data went out. Memory holds one closed connection to the proxy, with no byte count.
+    state: unknown
+    exhibits: [mem_netscan]
+    query: ForeignPort 3128
+    alternative_tested: Ordinary proxy use such as updates.
+    limits: Proxy and firewall records are needed. Lab 7.1 holds them.
+    ai_assisted: false

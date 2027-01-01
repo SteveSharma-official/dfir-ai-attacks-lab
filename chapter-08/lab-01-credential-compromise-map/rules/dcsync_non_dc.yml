@@ -1,0 +1,25 @@
+title: Directory Replication Requested by a Non-Domain-Controller Account
+id: 6f0f6a0e-3b0b-4a57-9b0e-5a1c7d1f2e88
+status: experimental
+author: Steve Sharma
+date: 2027-03-10
+description: Lab 8.1. Replication rights used by an account that is not a DC machine account.
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    Channel: Security
+    EventID: 4662
+    Properties|contains:
+      - '1131f6aa-9c07-11d1-f79f-00c04fc2dcd2'
+      - '1131f6ad-9c07-11d1-f79f-00c04fc2dcd2'
+  filter_machine:
+    SubjectUserName|endswith: '$'
+  condition: selection and not filter_machine
+falsepositives:
+  - Directory synchronisation service accounts (baseline these first)
+level: high
+tags:
+  - attack.credential-access
+  - attack.t1003.006

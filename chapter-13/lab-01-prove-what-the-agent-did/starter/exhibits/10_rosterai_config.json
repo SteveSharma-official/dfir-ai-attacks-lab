@@ -1,0 +1,10 @@
+{
+ "agent": "ROSTER-AI",
+ "system_prompt": "Help roster managers. Write only under roster/.",
+ "allowed_tools": [
+  "read_document",
+  "write_file"
+ ],
+ "write_path_enforced": false,
+ "model_id": "synthetic-model-2027-01"
+}

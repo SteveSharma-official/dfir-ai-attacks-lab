@@ -1,0 +1,47 @@
+time_created,computer,event_id,account,workstation,src_ip,src_port,logon_id,target,detail
+2027-03-07 03:07:20.040,FS02,4624,svc-scan,SCAN01,10.20.30.41,55668,0x992f90,,"LogonType 3, NtLmSsp"
+2027-03-07 03:30:37.016,FS02,4624,svc-scan,SCAN01,10.20.30.41,64104,0x7f0367,,"LogonType 3, NtLmSsp"
+2027-03-07 03:53:15.032,FS02,4624,svc-scan,SCAN01,10.20.30.41,58228,0x2fb17c,,"LogonType 3, NtLmSsp"
+2027-03-07 04:16:03.018,FS02,4624,svc-archive,BKP01,10.20.30.40,50012,0x5a23d5,,"LogonType 3, NtLmSsp"
+2027-03-07 04:39:34.035,FS02,4624,svc-scan,SCAN01,10.20.30.41,58553,0x3e4415,,"LogonType 3, NtLmSsp"
+2027-03-07 05:02:36.016,FS02,4624,svc-scan,SCAN01,10.20.30.41,55301,0xa07a70,,"LogonType 3, NtLmSsp"
+2027-03-07 05:25:31.028,FS02,4624,svc-archive,BKP01,10.20.30.40,61934,0x6c90a9,,"LogonType 3, NtLmSsp"
+2027-03-07 05:48:50.023,FS02,4624,svc-scan,SCAN01,10.20.30.41,60652,0x967347,,"LogonType 3, NtLmSsp"
+2027-03-07 06:11:46.030,FS02,4624,svc-archive,BKP01,10.20.30.40,53917,0x7b0a18,,"LogonType 3, NtLmSsp"
+2027-03-07 06:34:09.031,FS02,4624,svc-archive,BKP01,10.20.30.40,56109,0xa2b1d3,,"LogonType 3, NtLmSsp"
+2027-03-07 06:57:44.028,FS02,4624,svc-archive,BKP01,10.20.30.40,58938,0x219a72,,"LogonType 3, NtLmSsp"
+2027-03-07 07:20:30.035,FS02,4624,svc-scan,SCAN01,10.20.30.41,50194,0xe269a9,,"LogonType 3, NtLmSsp"
+2027-03-07 07:43:45.025,FS02,4624,svc-archive,BKP01,10.20.30.40,63733,0x3b0537,,"LogonType 3, NtLmSsp"
+2027-03-07 08:06:03.021,FS02,4624,svc-scan,SCAN01,10.20.30.41,61786,0x75dc9f,,"LogonType 3, NtLmSsp"
+2027-03-07 08:29:05.018,FS02,4624,svc-scan,SCAN01,10.20.30.41,56559,0xe1bc52,,"LogonType 3, NtLmSsp"
+2027-03-07 08:52:17.016,FS02,4624,svc-archive,BKP01,10.20.30.40,55078,0x3d1c9a,,"LogonType 3, NtLmSsp"
+2027-03-07 09:15:42.022,FS02,4624,svc-scan,SCAN01,10.20.30.41,49397,0x582c9c,,"LogonType 3, NtLmSsp"
+2027-03-07 09:38:26.036,FS02,4624,svc-archive,BKP01,10.20.30.40,59191,0xebf4a8,,"LogonType 3, NtLmSsp"
+2027-03-07 10:01:29.029,FS02,4624,svc-archive,BKP01,10.20.30.40,55721,0xb260cd,,"LogonType 3, NtLmSsp"
+2027-03-07 10:24:12.024,FS02,4624,svc-scan,SCAN01,10.20.30.41,52620,0xa9c943,,"LogonType 3, NtLmSsp"
+2027-03-07 10:47:00.014,FS02,4624,svc-scan,SCAN01,10.20.30.41,57991,0x220033,,"LogonType 3, NtLmSsp"
+2027-03-07 11:10:09.029,FS02,4624,svc-archive,BKP01,10.20.30.40,64854,0x2f7296,,"LogonType 3, NtLmSsp"
+2027-03-07 11:33:29.017,FS02,4624,svc-archive,BKP01,10.20.30.40,57127,0xcfeaa1,,"LogonType 3, NtLmSsp"
+2027-03-07 11:56:30.025,FS02,4624,svc-scan,SCAN01,10.20.30.41,57659,0x3587be,,"LogonType 3, NtLmSsp"
+2027-03-07 12:19:48.025,FS02,4624,svc-archive,BKP01,10.20.30.40,59733,0xf883a1,,"LogonType 3, NtLmSsp"
+2027-03-07 12:42:49.034,FS02,4624,svc-scan,SCAN01,10.20.30.41,57925,0x491942,,"LogonType 3, NtLmSsp"
+2027-03-07 13:05:25.037,FS02,4624,svc-scan,SCAN01,10.20.30.41,52475,0x176b3e,,"LogonType 3, NtLmSsp"
+2027-03-07 13:28:30.039,FS02,4624,svc-archive,BKP01,10.20.30.40,52372,0xffe09f,,"LogonType 3, NtLmSsp"
+2027-03-07 13:51:05.024,FS02,4624,svc-scan,SCAN01,10.20.30.41,50873,0x4451d0,,"LogonType 3, NtLmSsp"
+2027-03-07 14:14:30.035,FS02,4624,svc-archive,BKP01,10.20.30.40,62301,0x2eb201,,"LogonType 3, NtLmSsp"
+2027-03-07 14:37:30.039,FS02,4624,svc-scan,SCAN01,10.20.30.41,56309,0xc8c981,,"LogonType 3, NtLmSsp"
+2027-03-07 15:00:25.014,FS02,4624,svc-scan,SCAN01,10.20.30.41,61075,0x36b1cf,,"LogonType 3, NtLmSsp"
+2027-03-07 15:23:39.031,FS02,4624,svc-archive,BKP01,10.20.30.40,59968,0x318828,,"LogonType 3, NtLmSsp"
+2027-03-07 15:44:58.226,FS02,4624,svc-backup,PRE01,10.20.30.21,61031,0x856b72,,"LogonType 3, NtLmSsp"
+2027-03-07 15:45:02.410,FS02,4698,svc-backup,,,,,\Microsoft\Windows\Maintenance\IdxSync,Scheduled task created
+2027-03-07 15:46:46.020,FS02,4624,svc-scan,SCAN01,10.20.30.41,57827,0xe37ee9,,"LogonType 3, NtLmSsp"
+2027-03-07 15:51:11.020,FS02,4663,svc-backup,,,,,D:\Reporting\extract\patients_preprod.bak,ReadData
+2027-03-07 15:51:11.480,FS02,4663,svc-backup,,,,,D:\Reporting\extract\patients_preprod.bak,ReadData
+2027-03-07 15:52:02.010,FS02,4663,svc-backup,,,,,D:\Reporting\extract\patients_preprod.bak,ReadData
+2027-03-07 15:53:40.300,FS02,4663,svc-backup,,,,,D:\Reporting\extract\patients_preprod.bak,ReadData
+2027-03-07 15:54:00.000,FS02,4719,SYSTEM,,,,,File System,Success auditing removed
+2027-03-07 16:05:00.000,FS02,4719,SYSTEM,,,,,File System,Success auditing added
+2027-03-07 16:06:14.200,FS02,4663,svc-backup,,,,,D:\Reporting\extract\patients_preprod.bak,ReadData
+2027-03-07 16:09:16.032,FS02,4624,svc-scan,SCAN01,10.20.30.41,53999,0x637409,,"LogonType 3, NtLmSsp"
+2027-03-07 16:10:51.700,FS02,4663,svc-backup,,,,,D:\Reporting\extract\patients_preprod.bak,ReadData
+2027-03-07 16:32:26.032,FS02,4624,svc-scan,SCAN01,10.20.30.41,50197,0xe0a6ec,,"LogonType 3, NtLmSsp"

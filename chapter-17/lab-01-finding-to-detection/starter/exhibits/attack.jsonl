@@ -1,0 +1,12 @@
+{"timestamp": "2027-03-07 15:14:02.731", "host": "PRE01", "EventID": 4688, "ParentProcessName": "C:\\Windows\\System32\\inetsrv\\w3wp.exe", "NewProcessName": "C:\\Windows\\System32\\cmd.exe", "CommandLine": "cmd.exe /c whoami /all"}
+{"timestamp": "2027-03-07 15:14:03.102", "host": "PRE01", "EventID": 4688, "ParentProcessName": "C:\\Windows\\System32\\inetsrv\\w3wp.exe", "NewProcessName": "C:\\Windows\\System32\\cmd.exe", "CommandLine": "cmd.exe /c ipconfig /all"}
+{"timestamp": "2027-03-07 15:14:03.488", "host": "PRE01", "EventID": 4688, "ParentProcessName": "C:\\Windows\\System32\\inetsrv\\w3wp.exe", "NewProcessName": "C:\\Windows\\System32\\cmd.exe", "CommandLine": "cmd.exe /c net group \"Domain Admins\" /domain"}
+{"timestamp": "2027-03-07 15:21:33.240", "host": "PRE01", "EventID": 4688, "ParentProcessName": "C:\\Windows\\System32\\inetsrv\\w3wp.exe", "NewProcessName": "C:\\Windows\\System32\\cmd.exe", "CommandLine": "cmd.exe /c type C:\\inetpub\\reports\\web.config"}
+{"timestamp": "2027-03-07 15:26:05.120", "host": "DC01", "EventID": 4769, "TargetUserName": "svc-report", "IpAddress": "10.20.30.21", "ServiceName": "svc-sql", "TicketEncryptionType": "0x17"}
+{"timestamp": "2027-03-07 15:26:05.191", "host": "DC01", "EventID": 4769, "TargetUserName": "svc-report", "IpAddress": "10.20.30.21", "ServiceName": "svc-backup", "TicketEncryptionType": "0x17"}
+{"timestamp": "2027-03-07 15:26:05.262", "host": "DC01", "EventID": 4769, "TargetUserName": "svc-report", "IpAddress": "10.20.30.21", "ServiceName": "svc-scan", "TicketEncryptionType": "0x17"}
+{"timestamp": "2027-03-07 15:26:05.333", "host": "DC01", "EventID": 4769, "TargetUserName": "svc-report", "IpAddress": "10.20.30.21", "ServiceName": "svc-print", "TicketEncryptionType": "0x17"}
+{"timestamp": "2027-03-07 15:26:05.404", "host": "DC01", "EventID": 4769, "TargetUserName": "svc-report", "IpAddress": "10.20.30.21", "ServiceName": "svc-pacs", "TicketEncryptionType": "0x17"}
+{"timestamp": "2027-03-07 15:26:05.475", "host": "DC01", "EventID": 4769, "TargetUserName": "svc-report", "IpAddress": "10.20.30.21", "ServiceName": "svc-hl7", "TicketEncryptionType": "0x17"}
+{"timestamp": "2027-03-07 15:31:08.000", "host": "DC01", "EventID": 4662, "SubjectUserName": "svc-backup", "Properties": "{1131f6aa-9c07-11d1-f79f-00c04fc2dcd2}"}
+{"timestamp": "2027-03-07 15:31:08.003", "host": "DC01", "EventID": 4662, "SubjectUserName": "svc-backup", "Properties": "{1131f6ad-9c07-11d1-f79f-00c04fc2dcd2}"}

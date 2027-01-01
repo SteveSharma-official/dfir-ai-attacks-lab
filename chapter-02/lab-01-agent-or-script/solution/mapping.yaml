@@ -1,0 +1,7 @@
+# status: observed (an exhibit shows it) or hypothesis (it needs other evidence)
+framework: "ATT&CK v20.2, ATLAS 2026.12"
+mapping:
+  - {id: T1595, name: Active Scanning, status: observed}
+  - {id: T1190, name: Exploit Public-Facing Application, status: hypothesis}
+  - {id: AML.T0016.004, name: Agentic AI, status: hypothesis}
+  - {id: T1588.007, name: Artificial Intelligence, status: hypothesis}

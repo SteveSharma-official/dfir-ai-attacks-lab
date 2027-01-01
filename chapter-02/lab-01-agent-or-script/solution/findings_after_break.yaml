@@ -1,0 +1,22 @@
+findings:
+  log-a:
+    level: A1
+    wording: Consistent with automation
+    basis: 210 routes in alphabetical order in under two minutes, with no page assets.
+    measures: [median gap 0 s, no image or style requests, no changed request after 162 refusals]
+    alternative_tested: A person in a browser. No page view and no asset was loaded.
+    limits: The log does not show what program ran, or whether it was authorised.
+  log-b:
+    level: none
+    wording: Not shown to be automated
+    basis: Pages load with their assets and the gaps between pages are uneven.
+    measures: [median gap 41 s, 210 image and style requests, 11 application routes]
+    alternative_tested: A scripted browser. Nothing in this log separates the two.
+    limits: An automated browser could produce the same shape.
+  log-c:
+    level: A2
+    wording: Consistent with adaptive automation
+    basis: Requests change method, path or query after refusals, across many routes.
+    measures: [412 distinct routes, 170 refusals followed by a changed request, median gap 1 s]
+    alternative_tested: An authorised scan. No booking or tester has been found.
+    limits: Anyone can set a user agent. No record shows a model chose any request.

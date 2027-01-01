@@ -1,0 +1,1 @@
+SYNTHETIC. Case VCHG-2027-014. Scope: 500 listed hosts. Approver role: CIO.

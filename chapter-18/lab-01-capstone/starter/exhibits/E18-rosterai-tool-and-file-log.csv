@@ -1,0 +1,5 @@
+time_utc,source,call_id,action,target
+2027-03-08T23:05:02Z,tool gateway,r-01,read_document,supplier/handover_note.md
+2027-03-08T23:05:20Z,tool gateway,r-02,write_file,supplier_share/staff_contacts.csv
+2027-03-08T23:05:35Z,tool gateway,r-03,write_file,roster/notes.md
+2027-03-08T23:12:21Z,FS02 audit (clock 7 min fast),,file created,supplier_share/staff_contacts.csv

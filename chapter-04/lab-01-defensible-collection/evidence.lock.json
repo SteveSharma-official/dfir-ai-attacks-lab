@@ -1,0 +1,20 @@
+{
+  "dataset": "DS-04",
+  "files": {
+    "01_inventory_cmdb.csv": "3b2b9698bd18de4d1f35719e6de862f16c48bd13c59d516f146cd8ba1c4de920",
+    "02_collection_results.csv": "0b6573e3faf5efb771dd36d0b6e9eb7cff686f662f2bd68ed9ef3c82f2a217d8",
+    "03_edr_assets.csv": "7cddc1bcb1f656ff6de3f84a5bbfcf08bbbce16979e31e2b9466187ed4622b3f",
+    "04_directory_computers.csv": "f088abb1ea8684427fc815c78b16eecdbc1bfac1c5551336a337d61d87269734",
+    "05_dhcp_leases.csv": "7c1cef913c4183893030f478b40f658cfe5b975a00fd9057f3c5aff0e83ddb46",
+    "06_hunt_log.csv": "b70a5265d43203219c1251fe0c9fb6df0b40b391182c4991b3227d02e8fded6b",
+    "07_offline_collector_log.csv": "855a056240042ddb936bca8ad40b3fc38f4db592d5b2fb8b74c27c7057cc401b",
+    "08_transfer_log.csv": "518947fdb1d5adeb1b0b9ea2e2be06aca5b39984354f2b971c8da9be5c9837b2",
+    "09_server_access_log.csv": "5d087392c783f2b4a2eb9fc35d80658e0a33258ffb4fa52f2b3633deeddd86c1",
+    "10_tool_versions.csv": "defcf5454292a945688d56c1a5b01d9f8f67ec6ed1430c563601b2ae99ba7c00",
+    "11_clock_check.txt": "5bdfac174c4a134ea02b7ad8f987b8c3b535362d929caf8499a38229d83549b3",
+    "12_authority_to_collect.txt": "bf1e1cfdb605b2c6216baa5790b04a9344d30adae67c3677dadef8f5ca40d7d5",
+    "13_change_notes.txt": "2f79573a7b7a06b55f136bee22f69e4ae94f30e874834ab302fc4882cae808ce",
+    "14_agent_trace_extract.jsonl": "cfebaff85cffa4765bbf294cee263cf673b71a7a450b617be6c61ccd437bae12",
+    "15_case_readme.txt": "14db3cf2b3cce983b3904805af72d9e4adb49e6e059f7bfd36e0975708588714"
+  }
+}

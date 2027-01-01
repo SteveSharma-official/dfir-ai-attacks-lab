@@ -1,0 +1,9 @@
+name: parent-process-field-after-update
+priority: 20
+transformations:
+    - id: parent_field
+      type: field_name_mapping
+      mapping:
+          ParentProcessName:
+              - ParentProcessName
+              - ParentProcess

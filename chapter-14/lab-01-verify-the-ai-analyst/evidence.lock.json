@@ -1,0 +1,16 @@
+{
+  "dataset": "DS-14",
+  "files": {
+    "01_signins.csv": "7783dbc07c62bd3aaaf83ab9a0e4204cb9e62bc70b62707b86f32eae07e082dc",
+    "02_pre01_events.csv": "b55aee6b900bea8de1d231812e2ec3433a2997bd837f0060000881dd38e678d4",
+    "03_web_access.csv": "4ab8e5643d683ff5b282b6c9242719fc9558615fd1173c89d2991777289b79bf",
+    "04_alerts.csv": "9127a718eb300bb289b97fc095554f671c2d5b10ab4f159a318c00de068549c8",
+    "05_storage_audit.csv": "383412bb456a84c4217ab93b8319450f0c57f2ba8431f7f0e2409d9b79a5dbcc",
+    "06_provider_trace_note.txt": "027a88fd1cfe35742594f517553bcc34d460e173daae18705f917dbbcd569bca",
+    "07_fs02_notes.csv": "3c60b8323621675df1e537bd2a2ec69deee1407f7239441d11b85ec926fdadb8",
+    "08_collection_status.txt": "3885a86ac7872acd455c3c1545c32b91b86c265d6b7906cb00d35bfb7dfb886f",
+    "09_mcp_gateway.csv": "02088b7ccded0c89bb46b52fd92cf583a5251311fd35b8cac5dd3e0efd7770e2",
+    "10_ai_summary_v1.txt": "b751ba96944eed435e73e89a36c9da6719cc28a7102e773bccca6756f62df857",
+    "11_ai_summary_v2.txt": "baea0a639422ff9ef56214e61610055d5aec9bcaefcc465ce0559009767990b8"
+  }
+}

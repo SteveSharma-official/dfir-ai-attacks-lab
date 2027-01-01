@@ -1,0 +1,3 @@
+Reply from the provider of the external agent trace (E14), 16 March 2027, to a direct question:
+'The trace we supplied is not continuous. Sequence 9 to 20, between 02:16 and 02:27 AEDT on
+8 March, was not retained because of a fault in our collection service.'

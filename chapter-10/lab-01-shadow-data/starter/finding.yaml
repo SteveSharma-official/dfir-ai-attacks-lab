@@ -1,0 +1,10 @@
+finding: F-10-01
+statement: ""
+identity: ""
+logging_gaps_utc: []       # [["2027-...Z", "2027-...Z"]]
+people_confirmed: null
+people_possible: null
+unknowns: []
+data_is_real: ""           # confirmed | not confirmed | unknown
+confirmed_by: ""
+exhibits: []               # file numbers, for example "03"

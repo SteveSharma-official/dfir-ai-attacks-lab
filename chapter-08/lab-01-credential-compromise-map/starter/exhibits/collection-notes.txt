@@ -1,0 +1,19 @@
+Collection notes for case VCHG-2027-014 (synthetic)
+
+Audit policy in force on the night, as recorded by the system owner:
+  DC01   Directory Service Access: Success (SACL on the domain object)
+         Kerberos Authentication Service: Success
+         Kerberos Service Ticket Operations: Success
+         Logon: Success
+  PRE01  Process Creation: Success, with command line
+         Logon: Success
+  FS02   Logon, Other Object Access, File System (SACL on D:\Reporting): Success
+Not in place: Sysmon on any host. No auditing of access to LSASS.
+Clock: FS02 runs 7 minutes fast (see Chapter 7). Its records are left as written.
+PRE01 was rebooted at 07:40 AEDT on 8 March before memory was captured.
+
+Inside C:\inetpub\reports\web.config (values withheld):
+  the password of VCHG\svc-report
+  a client secret for the Entra application "VCHG Report Publisher"
+Entra service principal sign-in logs: not yet exported.
+Sign-in of the supplier account r.singh at 02:07 AEDT: see the Entra export in Labs 7.1 and 11.1.

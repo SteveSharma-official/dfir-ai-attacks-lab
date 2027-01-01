@@ -1,0 +1,25 @@
+{
+ "tuning": {
+  "r1_web_shell": {
+   "blind_spot": ""
+  },
+  "r2_rc4_tickets": {
+   "blind_spot": ""
+  },
+  "r3_replication": {
+   "blind_spot": ""
+  }
+ },
+ "metrics": {
+  "incidents": null,
+  "onset_known": null,
+  "onset_unknown": null,
+  "median_detect_hours": null
+ },
+ "investment": {
+  "change": "",
+  "behaviours": [],
+  "evidence": [],
+  "proof_of_completion": ""
+ }
+}

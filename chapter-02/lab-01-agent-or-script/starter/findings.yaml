@@ -1,0 +1,5 @@
+# level: none, A1, A2, A3, A4 or A5. wording: copy the permitted wording for that rung.
+findings:
+  log-a: {level: "", wording: "", basis: "", measures: [], alternative_tested: "", limits: ""}
+  log-b: {level: "", wording: "", basis: "", measures: [], alternative_tested: "", limits: ""}
+  log-c: {level: "", wording: "", basis: "", measures: [], alternative_tested: "", limits: ""}

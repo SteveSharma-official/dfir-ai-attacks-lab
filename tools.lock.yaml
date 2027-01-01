@@ -1,0 +1,27 @@
+# Tools the labs use or the book discusses. The core labs need only those in requirements.txt.
+# check: installed = installed and run here; package = current package seen on PyPI;
+#        release = tag or commit seen in the source repository, not executed; confirm = still to check.
+# sha256 is recorded when a maintainer first downloads the release for a lab that needs it.
+checked: 2027-01-01
+tools:
+  - {name: PyYAML, version: 6.0.5, licence: MIT, source: "https://pypi.org/project/PyYAML/", labs: [all], check: installed}
+  - {name: pytest, version: 8.4.2, licence: MIT, source: "https://pypi.org/project/pytest/", labs: [all], check: installed}
+  - {name: DuckDB, version: 2.0.1, licence: MIT, source: "https://pypi.org/project/duckdb/", labs: ["2.1", "7.1", "10.1", "11.1"], check: installed}
+  - {name: pySigma, version: 2.6.0, licence: LGPL-2.1 (confirm), source: "https://pypi.org/project/pySigma/", labs: ["8.1", "9.1", "17.1"], check: installed}
+  - {name: pySigma-backend-sqlite, version: 2.4.0, licence: LGPL-3.0 (confirm), source: "https://pypi.org/project/pySigma-backend-sqlite/", labs: ["8.1", "17.1"], check: installed}
+  - {name: sigma-cli for KQL, version: 3.1.0, licence: LGPL-2.1 (confirm), source: "https://pypi.org/project/sigma-cli/", labs: ["8.1", "17.1"], check: installed}
+  - {name: YARA-X, version: 1.25.0, licence: BSD-3-Clause, source: "https://github.com/VirusTotal/yara-x", labs: ["9.1"], check: installed}
+  - {name: Volatility 3, version: 2.28.2, licence: Volatility Software License 1.0, source: "https://github.com/volatilityfoundation/volatility3", labs: ["6.1"], check: installed}
+  - {name: Dissect, version: "3.22", licence: AGPL-3.0, source: "https://github.com/fox-it/dissect", labs: ["6.1", "7.1"], check: installed}
+  - {name: Plaso, version: "20261229", licence: Apache-2.0, source: "https://github.com/log2timeline/plaso", labs: ["7.1"], check: package}
+  - {name: Velociraptor, version: 0.77.6, licence: AGPL-3.0, source: "https://github.com/Velocidex/velociraptor", labs: ["4.2"], check: release}
+  - {name: Hayabusa, version: 4.7.0, licence: RPL-1.5, source: "https://github.com/Yamato-Security/hayabusa", labs: ["6.1", "7.1", "8.1"], check: release}
+  - {name: Chainsaw, version: 2.18.3, licence: GPL-3.0, source: "https://github.com/WithSecureLabs/chainsaw", labs: ["6.1", "8.1"], check: release}
+  - {name: Timesketch, version: "20261014", licence: Apache-2.0, source: "https://github.com/google/timesketch", labs: ["7.1"], check: release}
+  - {name: UAC, version: 3.5.0, licence: Apache-2.0, source: "https://github.com/tclahr/uac", labs: ["6.2"], check: release}
+  - {name: GOAD, version: 3.0.0, licence: GPL-3.0, source: "https://github.com/Orange-Cyberdefense/GOAD", labs: ["8.2"], check: release}
+  - {name: AgentDFIR, version: 5.8.0, licence: MIT, source: "https://github.com/efij/AgentDFIR", labs: ["13.2"], check: release}
+  - {name: AI DFIR Toolkit, version: artifacts-1.2.0, licence: Apache-2.0 with a separate data licence, source: "https://github.com/depalmar/ai-dfir-toolkit", labs: ["13.2"], check: release}
+  - {name: Ollama, version: 0.40.26, licence: MIT, source: "https://github.com/ollama/ollama", labs: ["13.2", "14.2"], check: release}
+not_used:
+  - {name: KAPE, reason: Not available for commercial use since 1 January 2026}

@@ -1,0 +1,5 @@
+FS02 triage pack, case VCHG-2027-014 (synthetic).
+Memory captured 08:15 to 08:24 AEDT on 8 March 2027 by the clock on the analyst's phone.
+FS02 clock measured 420 seconds fast at 08:20 AEDT. Lab 7.1 tests whether that held overnight.
+Process creation auditing (4688) was never enabled on FS02. No disk image has been taken.
+evtx_tool_d.csv was produced with an analyst's saved profile.

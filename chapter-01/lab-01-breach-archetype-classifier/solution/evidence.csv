@@ -1,0 +1,19 @@
+brief,record,status
+1,original message,held
+1,file access log for the finance server,not requested
+1,staged archives on the host,missing
+2,change records,held
+2,provider traffic report,not requested
+2,capacity graphs,missing
+3,configuration history,held
+3,object access log,not requested
+3,container inventory,missing
+4,vendor sign-in and remote access log,held
+4,contract notification clause,not requested
+4,all sessions by the support account,missing
+5,full agent trace from the provider,held
+5,server process log,not requested
+5,file changes on the research server,missing
+6,original message,held
+6,database and file access logs,not requested
+6,egress records,missing

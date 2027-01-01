@@ -1,0 +1,15 @@
+inject,choice,authorised_by,reason
+1,B,,Alert is unexplained and the account should be idle
+2,A,,Mail and chat depend on the domain under investigation
+3,B,on-call IT manager,Stop the traffic and keep memory
+4,A,,Memory expires first
+5,A,,Console retention is limited
+6,A,,Sessions must be recorded before they end
+7,A,on-call IT manager,Live access must stop now
+8,A,,Local log is small
+9,B,on-call IT manager,"Keep the agent's state, then remove its reach"
+10,A,,Patient safety comes before isolation
+11,B,,Same account seen; memory is volatile
+12,A,on-call IT manager,Next likely step is the directory
+13,A,,Their retention is running
+14,B,,Only what the records support

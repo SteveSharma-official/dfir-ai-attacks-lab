@@ -1,0 +1,9 @@
+time_created,computer,event_id,account,workstation,src_ip,src_port,logon_id,target,detail
+2027-03-07 15:14:02.731,PRE01,4688,svc-report,,,,,w3wp.exe,cmd.exe /c whoami /all
+2027-03-07 15:14:03.102,PRE01,4688,svc-report,,,,,w3wp.exe,cmd.exe /c ipconfig /all
+2027-03-07 15:14:03.488,PRE01,4688,svc-report,,,,,w3wp.exe,"cmd.exe /c net group ""Domain Admins"" /domain"
+2027-03-07 15:21:33.240,PRE01,4688,svc-report,,,,,w3wp.exe,cmd.exe /c type C:\inetpub\reports\web.config
+2027-03-07 15:26:05.004,PRE01,4688,svc-report,,,,,cmd.exe,powershell.exe -NoProfile -File C:\ProgramData\q.ps1
+2027-03-07 15:26:05.390,PRE01,4688,svc-report,,,,,cmd.exe,cmd.exe /c nltest /dclist:vchg
+2027-03-07 15:38:01.902,PRE01,4688,svc-backup,,,,,cmd.exe,schtasks.exe /create /s FS02 /tn \Microsoft\Windows\Maintenance\IdxSync ...
+2027-03-07 15:38:02.655,PRE01,4688,svc-backup,,,,,cmd.exe,cmd.exe /c schtasks /run /s FS02 /tn \Microsoft\Windows\Maintenance\IdxSync

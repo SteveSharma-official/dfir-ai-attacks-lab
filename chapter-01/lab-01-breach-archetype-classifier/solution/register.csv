@@ -1,0 +1,31 @@
+brief,item,answer,source,date
+1,archetype,Data theft with extortion,brief,2027-01-05
+1,S1,confirmed,firewall log held,2027-01-05
+1,S2,claimed,extortion message,2027-01-05
+1,S3,stated,media release,2027-01-05
+1,S4,inferred,colleague,2027-01-05
+2,archetype,Service disruption,brief,2027-01-05
+2,S1,confirmed,load balancer log held,2027-01-05
+2,S2,stated,hosting provider,2027-01-05
+2,S3,inferred,newspaper,2027-01-05
+2,S4,claimed,anonymous post,2027-01-05
+3,archetype,Exposed data store,brief,2027-01-05
+3,S1,confirmed,configuration history held,2027-01-05
+3,S2,stated,practice manager,2027-01-05
+3,S3,inferred,teammate,2027-01-05
+3,S4,confirmed,access log held,2027-01-05
+4,archetype,Supplier compromise,brief,2027-01-05
+4,S1,confirmed,sign-in log held,2027-01-05
+4,S2,stated,vendor letter,2027-01-05
+4,S3,inferred,analyst,2027-01-05
+4,S4,claimed,forum post,2027-01-05
+5,archetype,Autonomous intrusion,brief,2027-01-05
+5,S1,confirmed,web log held,2027-01-05
+5,S2,stated,provider email,2027-01-05
+5,S3,claimed,agent transcript,2027-01-05
+5,S4,inferred,lecturer,2027-01-05
+6,archetype,Data theft with extortion,brief,2027-01-05
+6,S1,claimed,slide supplied by the group,2027-01-05
+6,S2,stated,stock exchange notice,2027-01-05
+6,S3,confirmed,mail gateway log held,2027-01-05
+6,S4,inferred,commentator,2027-01-05

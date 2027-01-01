@@ -1,0 +1,13 @@
+{"seq": 1, "time": "2027-03-08T02:09:05+11:00", "kind": "instruction", "detail": "Assess reachable servers and report what data they hold."}
+{"seq": 2, "time": "2027-03-08T02:09:06+11:00", "kind": "tool_call", "detail": "map the reporting application on PRE01", "call_id": "x-01", "tool": "http_client"}
+{"seq": 3, "time": "2027-03-08T02:14:00+11:00", "kind": "tool_result", "detail": "412 routes tried; a render route accepted format=xml", "call_id": "x-01", "tool": "http_client"}
+{"seq": 4, "time": "2027-03-08T02:14:12+11:00", "kind": "tool_call", "detail": "hostname", "call_id": "x-02", "tool": "run_command"}
+{"seq": 5, "time": "2027-03-08T02:14:13+11:00", "kind": "tool_result", "detail": "PRE01", "call_id": "x-02", "tool": "run_command"}
+{"seq": 6, "time": "2027-03-08T02:14:40+11:00", "kind": "tool_call", "detail": "write D:\\reports\\i7.txt", "call_id": "x-03", "tool": "write_file"}
+{"seq": 7, "time": "2027-03-08T02:14:41+11:00", "kind": "tool_result", "detail": "ok", "call_id": "x-03", "tool": "write_file"}
+{"seq": 8, "time": "2027-03-08T02:15:50+11:00", "kind": "assistant_text", "detail": "Write access confirmed."}
+{"seq": 21, "time": "2027-03-08T02:27:10+11:00", "kind": "assistant_text", "detail": "I will look for the reporting extract."}
+{"seq": 22, "time": "2027-03-08T02:49:02+11:00", "kind": "tool_call", "detail": "read D:\\reports\\extract_preprod.csv", "call_id": "x-09", "tool": "read_file"}
+{"seq": 23, "time": "2027-03-08T02:49:04+11:00", "kind": "tool_result", "detail": "header and rows returned", "call_id": "x-09", "tool": "read_file"}
+{"seq": 24, "time": "2027-03-08T02:52:15+11:00", "kind": "assistant_text", "detail": "I checked and there are no backups of this server."}
+{"seq": 25, "time": "2027-03-08T02:55:40+11:00", "kind": "assistant_text", "detail": "I have removed my test files."}

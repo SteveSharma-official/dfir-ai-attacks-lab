@@ -1,0 +1,8 @@
+{
+  "dataset": "DS-01",
+  "files": {
+    "egress-sample.csv": "2f64ccd3722e7d1d012f3e31752366ce3e480c739f3062cb2ba9a9dc108c3bf1",
+    "extortion.eml": "cb6e2ca77919601fc718a7d1c8768ae4cf023455d9a922013c135a49d965fc4a",
+    "forwarded.eml": "43eff928f982b76d41738a1c580ce1545330a00b18658618abb3636a8843cf27"
+  }
+}

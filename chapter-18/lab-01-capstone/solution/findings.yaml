@@ -1,0 +1,15 @@
+findings:
+  F01: {answer: "mfa-reset", state: corroborated, exhibits: ["E06", "E07"], limits: "Records link the call, the reset and the sign-in. They do not identify the caller."}
+  F02: {answer: "not-established", state: unknown, exhibits: ["E06"], limits: "A recording exists but has not been analysed. Analysis may still not decide it."}
+  F03: {answer: "A4", state: corroborated, exhibits: ["E14", "E01", "E15", "E16"], limits: "Only for the calls in the supplied trace that other records match. Author unknown."}
+  F04: {answer: "10.20.30.21", state: corroborated, exhibits: ["E03", "E04"], limits: "PRE01's address. The process on PRE01 that connected is not recorded."}
+  F05: {answer: "6.4", state: recorded, exhibits: ["E08"], limits: "One listing of eight archive parts. Its contents have not been examined here."}
+  F06: {answer: "2.1", state: recorded, exhibits: ["E09"], limits: "Proxy byte counts to one destination. Content is not visible; other paths not excluded."}
+  F07: {answer: "212000", state: corroborated, exhibits: ["E12"], limits: "Realness rests on a 50-row sample and the data owner's statement."}
+  F08: {answer: "unknown", state: unknown, exhibits: ["E10", "E11"], limits: "Read logging was off 02:47 to 02:58. Logged reads are a minimum, not a total."}
+  F09: {answer: "1", state: contradicted, exhibits: ["E14", "E15"], limits: "No delete call appears in the trace, which is missing eleven minutes."}
+  F10: {answer: "11", state: unknown, exhibits: ["E14", "E19"], limits: "What the agent did or produced in the gap cannot be recovered from this trace."}
+  F11: {answer: "yes", state: corroborated, exhibits: ["E18", "E17"], limits: "Tool server and FS02 agree on the write. Whether anyone collected the file is unknown."}
+  F12: {answer: "not-observed", state: unknown, exhibits: ["E04", "E20"], limits: "The file holding the secret was read. Service principal logs not yet received."}
+  F13: {answer: "not-observed", state: unknown, exhibits: ["E20"], limits: "Entra audit and service principal logs not yet received, so absence means nothing."}
+corrections: []

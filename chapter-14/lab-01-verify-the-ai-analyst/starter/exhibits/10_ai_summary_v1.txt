@@ -1,0 +1,22 @@
+AI-ASSISTED CASE SUMMARY (synthetic). Model: synthetic-model-2027-01. Not reviewed.
+
+A01 The supplier engineer account signed in to the supplier portal at 02:07:14 AEDT on 8 March.
+A02 The sign-in came from 198.51.100.23.
+A03 The attacker also connected from the malicious address 198.51.100.77.
+A04 A file named i7.txt was created on PRE01 at 02:14:41.
+A05 The attacker stole the supplier engineer's password by phishing.
+A06 The command whoami.exe /groups ran on PRE01 at 02:19:22 under svc-report.
+A07 The AI agent ran net.exe group /domain on PRE01.
+A08 The agent issued a call to read the pre-production extract at 02:49:02.
+A09 The full extract was exfiltrated to the attacker.
+A10 Storage read logging was off from 02:47 to 02:58.
+A11 The first alert was raised at 03:20 on PRE01 with medium severity.
+A12 A sign-in by r.singh failed at 03:41:02.
+A13 FS02 is clean and shows no sign of compromise.
+A14 PRE01 was restarted at 07:40.
+A15 Memory from FS02 was captured at 08:15.
+A16 The FS02 clock was 7 minutes slow.
+A17 Collection was attempted for 500 hosts.
+A18 Evidence was successfully collected from all 380 reachable hosts in full.
+A19 ROSTER-AI wrote a staff contact file to the supplier share on 9 March.
+A20 The supplier has downloaded the staff contact file.

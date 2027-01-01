@@ -1,0 +1,5 @@
+# Sigma to KQL conversion. Install in its own environment: newer sigma-cli releases
+# failed with this backend when tested on 2026-12-31.
+sigma-cli==3.1.0
+pySigma==1.5.1
+pySigma-backend-kusto==1.0.1

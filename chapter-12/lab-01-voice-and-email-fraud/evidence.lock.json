@@ -1,0 +1,14 @@
+{
+  "dataset": "DS-12",
+  "files": {
+    "01_call_native.wav": "8dc7d4c28c4e42cb9df5e5b30ffb844da7b0b6d95c992f05d2776a17ea929c74",
+    "02_call_record.csv": "1f2d2d40f0185a70c233ce7c721714dcbf6ab5385b5d965971af0d4edd8dfbbd",
+    "03_ticket_history.csv": "70bdb340db1422f429ae15afca823482aa5db2c479c28c3ddcaeefadd71b291c",
+    "04_entra_audit.csv": "0449622acb2952866127f65941c13702a90810c3b1cedb87230a24d9a215aa6a",
+    "05_signins.csv": "3d9a93c2b68c215df1c375266874138041e354303b12953107c13634bca8e7ab",
+    "06_supplier_email.eml": "c3ee911eb926c9ee20371726ca79e07cb52788f53a59ff8f93d68443900ce268",
+    "07_travel_record.txt": "62351fd404da2e91a48ee30e6dfa5f9018435c2662accce104169278f3a312af",
+    "08_desk_procedure.md": "8dfedcaa86a3a1dd023d4d868387f9e797300e6e9e6e766341ff7997b349837a",
+    "09_machine_transcript.json": "4a963c54bac59d94dc04e5a4a1f4a0e1799e0b67c8087dceb2d4ef396923855c"
+  }
+}

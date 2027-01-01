@@ -1,0 +1,8 @@
+# tool: Chainsaw | version: 2.18.3
+TimeCreated,EventId,RecordId,Account,Detail
+2027-03-07 15:37:05.110,4624,99998,svc-archive,LogonType 3 from 10.20.30.40
+2027-03-07 15:44:58.226,4624,100001,svc-backup,LogonType 3 from 10.20.30.21
+2027-03-07 15:45:02.410,4698,100002,svc-backup,Task \Microsoft\Windows\Maintenance\IdxSync created
+2027-03-07 15:51:11.020,4663,100003,svc-backup,ReadData D:\Reporting\extract\patients_preprod.bak
+2027-03-07 15:54:00.000,4719,100004,SYSTEM,File System success auditing removed
+2027-03-07 16:05:00.000,4719,100005,SYSTEM,File System success auditing added

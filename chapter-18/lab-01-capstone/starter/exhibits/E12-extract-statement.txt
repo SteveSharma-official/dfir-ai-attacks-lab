@@ -1,0 +1,4 @@
+Statement by the reporting data owner, 11 March 2027
+The extract patients_preprod holds 212,000 patient rows in 24 parts.
+It was labelled pre-production test data. I compared a sample of 50 rows with the
+production system under supervision: all 50 matched real patients. It is not synthetic.

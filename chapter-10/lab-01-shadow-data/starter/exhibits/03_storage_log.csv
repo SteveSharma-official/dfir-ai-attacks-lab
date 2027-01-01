@@ -1,0 +1,9 @@
+time_utc,operation,status,auth_type,requester,caller_ip,object_key,response_bytes
+2027-03-07T13:10:02Z,GetBlob,200,OAuth,rpt-nightly,10.20.30.21,reports/activity_summary.csv,93000
+2027-03-07T15:39:58Z,GetBlob,403,OAuth,r.singh@brindlecourt.example,198.51.100.23,sample/patients_preprod/part-001,0
+2027-03-07T15:45:31Z,ListBlobs,200,AccountKey,,198.51.100.23,sample,6120
+2027-03-07T15:45:44Z,GetBlob,200,AccountKey,,198.51.100.23,sample/preview.csv,212000
+2027-03-07T15:46:10Z,GetBlob,200,AccountKey,,198.51.100.23,sample/patients_preprod/part-001,7850000
+2027-03-07T15:46:52Z,GetBlob,200,AccountKey,,198.51.100.23,sample/patients_preprod/part-002,7850000
+2027-03-07T15:58:31Z,GetBlob,200,AccountKey,,198.51.100.23,sample/patients_preprod/part-019,7850000
+2027-03-07T19:10:02Z,GetBlob,200,OAuth,rpt-nightly,10.20.30.21,reports/activity_summary.csv,93000

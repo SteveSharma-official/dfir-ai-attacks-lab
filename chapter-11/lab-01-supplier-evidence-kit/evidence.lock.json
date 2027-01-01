@@ -1,0 +1,14 @@
+{
+ "supplier/E1_gateway_log.csv": "e6e47fb17d3c65d522b466b3f90b6cd961bea34ae1cf3b322bcba4b582d63eff",
+ "supplier/E2_identity_signins.csv": "739ccf3069f4bb16635239426cc74c90f27886cb3036e8fa66bdd2960e113653",
+ "supplier/E3_endpoint_scan.json": "fea45423991256fa3b127a4b16597f81801af812e89faa5586262fa769594ca6",
+ "supplier/E4_workspace_access.csv": "4f3d4fba77ad7f1d38af2fa0e66e087fe8d0ae6d702a9790f5e226b0e8b57456",
+ "supplier/MANIFEST.sha256": "a0c929f51e5318a6b5aa52f99c8bbddf7617974e2d72acfd42dda081ba93765b",
+ "supplier/S0_incident_statement.md": "11ce9129ab177e2b39aa0b84d308c4da1a5f37790b38b89bb51c3e97c04bc264",
+ "vchg/O1_entra_signins.csv": "1f3a9690dc7fb9168f40246084d4f41b54c072e1032fb02dda3240e1b5549ac7",
+ "vchg/O2_transfer_log.csv": "e4f01855216711a1c99fe64492985e834b96046dbf60ee75671353534d018a6d",
+ "vchg/O3_servicedesk.csv": "42bb43b4e0bdd1f1459bce8b6b120de5cedc864a2953e2ab6a985b91cd41c3ba",
+ "vchg/O4_data_register.csv": "6882a8b3f1d096a6812a66e5d9228e72d183ac43aece91fd17100e854c1267a6",
+ "vchg/O5_contract_extract.md": "eaa417d87fae476fd185a3f24ad3ea703b2b07eb126b7da19fb6d073dd2734ed",
+ "vchg/O6_sample_match.csv": "0cf415dd692cb259c94a5171786f7ed8e9c222ed213a7baabbb60bcc37433829"
+}

@@ -1,0 +1,13 @@
+behaviour,source,logged,retention_days,rule_tested
+Help-desk MFA re-registration,Ticket and identity audit,yes,30,no
+Supplier sign-in from new address,Identity sign-ins,yes,30,no
+Web application starts a shell,PRE01 process creation,yes,14,yes
+Credential read from web.config,PRE01 command line,partial,14,no
+Burst of RC4 service tickets,DC01 security,yes,14,yes
+Directory replication,DC01 security,yes,14,yes
+Remote scheduled task,FS02 security,yes,14,no
+Patient file reads,FS02 object access,partial,14,no
+Large upload to new destination,Proxy and firewall,yes,30,no
+Internal agent tool calls,ROSTER-AI logs,partial,7,no
+Supplier-side sign-ins,Supplier identity provider,partial,7,no
+Process start on file server,FS02 process creation,no,0,no

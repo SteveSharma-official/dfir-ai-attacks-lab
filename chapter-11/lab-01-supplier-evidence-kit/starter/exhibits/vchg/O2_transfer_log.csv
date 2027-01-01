@@ -1,0 +1,4 @@
+time_utc,job,file,destination,rows,bytes
+2025-03-17T02:10:00Z,extract-042,patient_sample.csv,sftp.brindlecourt.example,212000,188416000
+2026-08-04T03:00:00Z,rpt-monthly,activity_summary.csv,sftp.brindlecourt.example,640,91000
+2027-02-01T03:00:00Z,rpt-monthly,activity_summary.csv,sftp.brindlecourt.example,655,93000

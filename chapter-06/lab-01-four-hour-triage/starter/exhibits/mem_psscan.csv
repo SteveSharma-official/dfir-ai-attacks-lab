@@ -1,0 +1,7 @@
+# tool: Volatility 3 | version: 2.28.2
+PID,PPID,Name,CreateTime,ExitTime
+4,0,System,2027-02-20 11:02:10,
+688,540,services.exe,2027-02-20 11:02:31,
+1204,688,svchost.exe,2027-02-20 11:02:40,
+4980,1204,powershell.exe,2027-03-07 15:45:04,
+6124,4980,7z.exe,2027-03-07 15:55:00,2027-03-07 16:10:31

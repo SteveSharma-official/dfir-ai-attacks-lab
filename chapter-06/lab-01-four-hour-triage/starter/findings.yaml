@@ -1,0 +1,49 @@
+# state: corroborated | recorded | claimed | contradicted | unknown
+# exhibits: file names without the extension, for example evtx_tool_a
+findings:
+  - finding: F-06-01   # Which remote logon reached FS02 just before the scheduled task appeared?
+    statement: ""
+    state: ""
+    exhibits: []
+    query: ""
+    time_recorded_utc: ""
+    time_corrected_utc: ""
+    alternative_tested: ""
+    limits: ""
+    ai_assisted: false
+  - finding: F-06-02   # What was running under the Task Scheduler service when memory was captured?
+    statement: ""
+    state: ""
+    exhibits: []
+    query: ""
+    time_recorded_utc: ""
+    time_corrected_utc: ""
+    alternative_tested: ""
+    limits: ""
+    ai_assisted: false
+  - finding: F-06-03   # Was an archive program executed, and when did it start?
+    statement: ""
+    state: ""
+    exhibits: []
+    query: ""
+    time_recorded_utc: ""
+    time_corrected_utc: ""
+    alternative_tested: ""
+    limits: ""
+    ai_assisted: false
+  - finding: F-06-04   # What can you say about rclone.exe?
+    statement: ""
+    state: ""
+    exhibits: []
+    query: ""
+    alternative_tested: ""
+    limits: ""
+    ai_assisted: false
+  - finding: F-06-05   # What can FS02 alone say about data leaving the network?
+    statement: ""
+    state: ""
+    exhibits: []
+    query: ""
+    alternative_tested: ""
+    limits: ""
+    ai_assisted: false

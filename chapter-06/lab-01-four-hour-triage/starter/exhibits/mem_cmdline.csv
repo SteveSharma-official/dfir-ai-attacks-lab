@@ -1,0 +1,4 @@
+# tool: Volatility 3 | version: 2.28.2
+PID,Name,Args
+1204,svchost.exe,svchost.exe -k netsvcs -p -s Schedule
+4980,powershell.exe,powershell.exe -NoProfile -File C:\ProgramData\idx.ps1

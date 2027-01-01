@@ -1,0 +1,14 @@
+# One entry for each output. Record the settings as they were when the tool ran.
+tools:
+  - {output: amcache.csv, tool: "", version: "", settings: ""}
+  - {output: evtx_tool_a.csv, tool: "", version: "", settings: ""}
+  - {output: evtx_tool_b.csv, tool: "", version: "", settings: ""}
+  - {output: evtx_tool_c.csv, tool: "", version: "", settings: ""}
+  - {output: evtx_tool_d.csv, tool: "", version: "", settings: ""}
+  - {output: mem_cmdline.csv, tool: "", version: "", settings: ""}
+  - {output: mem_info.txt, tool: "", version: "", settings: ""}
+  - {output: mem_netscan.csv, tool: "", version: "", settings: ""}
+  - {output: mem_pslist.csv, tool: "", version: "", settings: ""}
+  - {output: mem_psscan.csv, tool: "", version: "", settings: ""}
+  - {output: mft_extract.csv, tool: "", version: "", settings: ""}
+  - {output: prefetch.csv, tool: "", version: "", settings: ""}

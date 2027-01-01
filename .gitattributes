@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Exhibits must never be altered by line-ending conversion
+chapter-*/**/exhibits/** -text
+chapter-09/**/*.py text eol=lf
+*.png binary

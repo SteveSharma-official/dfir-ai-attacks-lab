@@ -1,0 +1,8 @@
+createdDateTime,userPrincipalName,ipAddress,appDisplayName,errorCode,mfaResult
+2027-02-28T23:00:44Z,r.singh@brindlecourt.example,192.0.2.44,VCHG Supplier Portal,0,satisfied
+2027-03-01T23:07:04Z,r.singh@brindlecourt.example,192.0.2.44,VCHG Supplier Portal,0,satisfied
+2027-03-02T23:14:05Z,r.singh@brindlecourt.example,192.0.2.44,VCHG Supplier Portal,0,satisfied
+2027-03-03T22:31:06Z,r.singh@brindlecourt.example,192.0.2.44,VCHG Supplier Portal,0,satisfied
+2027-03-04T22:38:07Z,r.singh@brindlecourt.example,192.0.2.44,VCHG Supplier Portal,0,satisfied
+2027-03-07T15:07:14Z,r.singh@brindlecourt.example,198.51.100.23,VCHG Supplier Portal,0,satisfied
+2027-03-08T22:45:08Z,r.singh@brindlecourt.example,192.0.2.44,VCHG Supplier Portal,0,satisfied

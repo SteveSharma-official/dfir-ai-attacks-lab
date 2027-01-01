@@ -1,0 +1,15 @@
+Received: from mx.vchg.example (10.20.0.25) by mail.vchg.example; Thu, 4 Mar 2027 13:40:11 +1100
+Received: from out7.mailhost.example (192.0.2.171) by mx.vchg.example; Thu, 4 Mar 2027 13:40:09 +1100
+Authentication-Results: mx.vchg.example; spf=pass smtp.mailfrom=brindlecourt-reports.example; dkim=pass header.d=brindlecourt-reports.example; dmarc=pass header.from=brindlecourt-reports.example
+Date: Thu, 04 Mar 2027 02:40:05 +0000
+From: "Brindlecourt Support" <support@brindlecourt-reports.example>
+Reply-To: helpdesk.brindlecourt@mailbox.example
+To: servicedesk@vchg.example
+Message-ID: <b71c0e@brindlecourt-reports.example>
+Subject: Engineer phone replacement today, ticket SD-40102
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+LAB EXHIBIT. SYNTHETIC.
+
+Our engineer has a new phone and will ring you this afternoon about ticket SD-40102.

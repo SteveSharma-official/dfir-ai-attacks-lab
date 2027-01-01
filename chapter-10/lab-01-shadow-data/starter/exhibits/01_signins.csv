@@ -1,0 +1,5 @@
+time_utc,user,sign_in_type,ip,application,result
+2027-03-01T22:31:04Z,r.singh@brindlecourt.example,interactive,192.0.2.44,VCHG Supplier Portal,success
+2027-03-03T22:34:31Z,r.singh@brindlecourt.example,interactive,192.0.2.44,VCHG Supplier Portal,success
+2027-03-07T15:07:14Z,r.singh@brindlecourt.example,interactive,198.51.100.23,VCHG Supplier Portal,success
+2027-03-07T15:40:52Z,r.singh@brindlecourt.example,non-interactive,198.51.100.23,Azure Resource Manager,success

@@ -1,0 +1,6 @@
+Lineage notes (synthetic)
+Job copy-preprod-sample, run 2025-03-18 by j.okafor (left the organisation in September 2025).
+Source: production reporting database. Target: storage account vchgreporting, container sample.
+Transform step 'mask_identifiers' is present in the job file and was disabled in that run.
+Design document, 2025-03-20: 'sample data is synthetic'. No test is attached.
+Match test, 2027-03-11: 50 rows compared by keyed hash by the data owner, witnessed by the privacy officer.

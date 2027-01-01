@@ -1,0 +1,17 @@
+# DS-03. Obligation register for VCHG-2027-014 (synthetic), sealed late on Friday 12 March 2027.
+case: VCHG-2027-014
+as_at: "2027-03-12T09:00:00+11:00"
+events:
+  - {id: E1, happened: "2027-03-08T03:20:00+11:00", recorded: "2027-03-08T03:26:00+11:00", who: SOC analyst, knew: "Medium alert on one server. Deferred until morning.", exhibit: EX-03-01}
+  - {id: E2, happened: "2027-03-08T07:40:00+11:00", recorded: "2027-03-08T07:52:00+11:00", who: SOC analyst, knew: "Signs of credential theft. PRE01 rebooted.", exhibit: EX-03-02}
+  - {id: E3, happened: "2027-03-08T11:30:00+11:00", recorded: "2027-03-08T12:05:00+11:00", who: CISO, knew: "Told domain credentials are likely stolen.", exhibit: EX-03-03}
+  - {id: E4, happened: "2027-03-10T16:30:00+11:00", recorded: "2027-03-10T16:41:00+11:00", who: Privacy officer, knew: "Extortion email claims all patient data and 6.4 GB.", exhibit: EX-03-05}
+# status: running | counsel_to_decide | not_triggered | unknown | met
+# The script does date arithmetic. It does not decide whether a duty applies.
+duties:
+  - {id: D1, name: SOCI significant impact report, trigger: E2, period: {hours: 12}, status: counsel_to_decide}
+  - {id: D2, name: SOCI relevant impact report, trigger: E2, period: {hours: 72}, status: counsel_to_decide}
+  - {id: D3, name: NDB assessment (s 26WH), trigger: E2, period: {days: 30}, status: running}
+  - {id: D4, name: Ransomware payment report, status: not_triggered, note: "No payment made or agreed."}
+  - {id: D5, name: My Health Records notice (s 75), status: unknown, note: "Access not yet checked."}
+amendments: []

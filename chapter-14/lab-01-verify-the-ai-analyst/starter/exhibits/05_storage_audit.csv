@@ -1,0 +1,3 @@
+time,event,detail
+2027-03-08T02:47:00+11:00,read_logging_disabled,extract share
+2027-03-08T02:58:00+11:00,read_logging_enabled,extract share

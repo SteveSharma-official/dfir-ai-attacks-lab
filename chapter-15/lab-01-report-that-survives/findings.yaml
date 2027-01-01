@@ -1,0 +1,41 @@
+findings:
+- id: F-01
+  statement: The supplier account signed in at 02:07 AEDT on 8 March with an MFA method
+    registered by telephone request on 4 March.
+  state: corroborated
+  confidence: high
+  exhibits: [EX-15-09, EX-15-10]
+  alternative: The engineer made the call and the sign-in. Not yet tested with the engineer.
+  limits: We cannot determine whether the caller's voice was synthetic.
+- id: F-02
+  statement: Archive files totalling 6.4 GB were staged.
+  state: recorded
+  confidence: high
+  exhibits: [EX-15-01]
+  alternative: Scheduled backup. No matching job was found.
+  limits: File sizes show volume staged, not what left.
+  total: {exhibit: EX-15-01, column: bytes, gb: 6.4}
+- id: F-03
+  statement: 2.1 GB was sent to one external address between 03:11 and 03:17 AEDT.
+  state: recorded
+  confidence: moderate
+  exhibits: [EX-15-02]
+  alternative: Approved supplier upload. The address is not on the approved list.
+  limits: Covers traffic through the proxy only. Content was not captured.
+  total: {exhibit: EX-15-02, column: bytes_out, gb: 2.1}
+- id: F-04
+  statement: The PRE01 extract held 212,000 rows, and sampled rows matched real patients.
+  state: corroborated
+  confidence: high
+  exhibits: [EX-15-03, EX-15-04]
+  alternative: Synthetic test data, as the project team stated. Sample matching rejects it.
+  limits: Read logging was off from 02:47 to 02:58, so records read cannot be counted.
+- id: F-05
+  statement: The agent's report that it deleted its test files is not supported. The
+    available trace shows no delete call and i7.txt remained on PRE01.
+  state: contradicted
+  confidence: high
+  exhibits: [EX-15-05, EX-15-06, EX-15-07, EX-15-08]
+  alternative: A delete call inside the trace gap. The file's presence shows it did not
+    remove i7.txt.
+  limits: Provider trace is missing 02:16 to 02:27 AEDT. Other test files are unknown.

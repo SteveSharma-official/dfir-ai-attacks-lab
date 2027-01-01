@@ -1,0 +1,16 @@
+finding: F-10-01
+statement: >
+  Logs show successful reads of four objects holding data on 26,501 people. Read logging was then off for
+  11 minutes, during which the same access could reach data on 212,000 people.
+identity: >
+  Shared storage key, listed by the supplier engineer's account five minutes earlier from the same address.
+  The link from the key to the account is an inference. Other holders of the key have not been excluded.
+logging_gaps_utc: [["2027-03-07T15:47:00Z", "2027-03-07T15:58:00Z"]]
+people_confirmed: 26501
+people_possible: 212000
+unknowns:
+  - Which objects were read while logging was off. No object-level record exists for that period.
+  - Who was operating the account or holding the key.
+data_is_real: confirmed
+confirmed_by: Data owner, 50 rows by keyed hash, witnessed by the privacy officer. Rests on a sample.
+exhibits: ["02", "03", "05", "06", "07", "08"]

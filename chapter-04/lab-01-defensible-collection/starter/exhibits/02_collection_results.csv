@@ -1,0 +1,471 @@
+host,result,detail
+DC01,collected,complete
+DC02,collected,complete
+PRE01,collected,complete
+FS02,collected,complete
+SRV-ID02,collected,complete
+SRV-ID03,collected,complete
+SRV-ID04,collected,complete
+SRV-ID05,collected,complete
+SRV-ID08,collected,complete
+SRV-APP01,collected,complete
+SRV-APP02,collected,complete
+SRV-APP03,collected,complete
+SRV-APP04,collected,complete
+SRV-APP05,collected,complete
+SRV-APP06,collected,complete
+SRV-APP07,collected,complete
+SRV-APP08,collected,complete
+SRV-APP09,collected,complete
+SRV-APP10,collected,complete
+SRV-APP11,collected,complete
+SRV-APP12,collected,complete
+SRV-APP13,collected,complete
+SRV-APP14,collected,complete
+SRV-APP15,collected,complete
+SRV-APP16,collected,complete
+SRV-APP17,collected,complete
+SRV-APP18,collected,complete
+SRV-APP19,collected,complete
+SRV-APP20,collected,complete
+SRV-APP21,collected,complete
+SRV-APP23,collected,complete
+SRV-APP24,collected,complete
+SRV-APP25,collected,complete
+SRV-APP26,collected,complete
+SRV-APP27,collected,complete
+SRV-APP28,collected,complete
+SRV-GEN001,collected,complete
+SRV-GEN002,collected,complete
+SRV-GEN003,collected,complete
+SRV-GEN004,collected,complete
+SRV-GEN005,collected,complete
+SRV-GEN006,collected,complete
+SRV-GEN007,collected,complete
+SRV-GEN009,collected,complete
+SRV-GEN010,collected,complete
+SRV-GEN011,collected,complete
+SRV-GEN014,collected,complete
+SRV-GEN015,collected,complete
+SRV-GEN017,collected,complete
+SRV-GEN018,collected,complete
+SRV-GEN019,collected,complete
+SRV-GEN020,collected,complete
+SRV-GEN022,collected,complete
+SRV-GEN024,collected,complete
+SRV-GEN026,collected,complete
+SRV-GEN027,collected,complete
+SRV-GEN028,collected,complete
+SRV-GEN029,collected,complete
+SRV-GEN030,collected,complete
+SRV-GEN031,collected,complete
+SRV-GEN032,collected,complete
+SRV-GEN033,collected,complete
+SRV-GEN035,collected,complete
+SRV-GEN037,collected,complete
+SRV-GEN038,collected,complete
+SRV-GEN039,collected,complete
+SRV-GEN040,collected,complete
+SRV-GEN043,collected,complete
+SRV-GEN044,collected,complete
+SRV-GEN045,collected,complete
+SRV-GEN046,collected,complete
+SRV-GEN047,collected,complete
+SRV-GEN051,collected,complete
+SRV-GEN052,collected,complete
+SRV-GEN053,collected,complete
+SRV-GEN055,collected,complete
+SRV-GEN056,collected,complete
+SRV-GEN057,collected,complete
+SRV-GEN058,collected,complete
+SRV-GEN059,collected,complete
+WS-ADM002,collected,complete
+WS-ADM003,collected,complete
+WS-ADM004,collected,complete
+WS-ADM005,collected,complete
+WS-ADM006,collected,PARTIAL: upload limit reached
+WS-ADM007,collected,complete
+WS-ADM009,collected,complete
+WS-ADM010,collected,complete
+WS-ADM011,collected,complete
+WS-ADM012,collected,complete
+WS-ADM014,collected,complete
+WS-ADM015,collected,complete
+WS-ADM016,collected,complete
+WS-ADM017,collected,complete
+WS-ADM018,collected,complete
+WS-ADM020,collected,complete
+WS-ADM021,collected,complete
+WS-ADM022,collected,complete
+WS-ADM023,collected,complete
+WS-ADM024,collected,complete
+WS-ADM025,collected,complete
+WS-ADM026,collected,complete
+WS-ADM027,collected,complete
+WS-ADM028,collected,complete
+WS-ADM029,collected,complete
+WS-ADM030,collected,complete
+WS-ADM031,collected,complete
+WS-ADM032,collected,complete
+WS-ADM033,collected,complete
+WS-ADM034,collected,complete
+WS-ADM036,collected,complete
+WS-ADM037,collected,complete
+WS-ADM038,collected,complete
+WS-ADM040,collected,complete
+WS-ADM043,collected,complete
+WS-ADM044,collected,complete
+WS-ADM045,collected,complete
+WS-ADM046,collected,complete
+WS-ADM047,collected,complete
+WS-ADM048,collected,complete
+WS-ADM049,collected,complete
+WS-ADM050,collected,complete
+WS-0001,collected,complete
+WS-0002,collected,complete
+WS-0003,collected,complete
+WS-0004,collected,complete
+WS-0005,collected,complete
+WS-0006,collected,complete
+WS-0009,collected,complete
+WS-0010,collected,complete
+WS-0011,collected,complete
+WS-0012,collected,complete
+WS-0013,collected,complete
+WS-0014,collected,complete
+WS-0015,collected,complete
+WS-0016,collected,complete
+WS-0017,collected,complete
+WS-0018,collected,complete
+WS-0019,collected,complete
+WS-0020,collected,complete
+WS-0022,collected,complete
+WS-0023,collected,complete
+WS-0024,collected,complete
+WS-0026,collected,complete
+WS-0027,collected,complete
+WS-0028,collected,complete
+WS-0029,collected,complete
+WS-0030,collected,complete
+WS-0032,collected,complete
+WS-0033,collected,PARTIAL: upload limit reached
+WS-0034,collected,complete
+WS-0036,collected,complete
+WS-0037,collected,complete
+WS-0039,collected,complete
+WS-0041,collected,complete
+WS-0042,collected,complete
+WS-0046,collected,complete
+WS-0047,collected,complete
+WS-0050,collected,complete
+WS-0051,collected,complete
+WS-0054,collected,complete
+WS-0055,collected,complete
+WS-0056,collected,complete
+WS-0057,collected,complete
+WS-0058,collected,complete
+WS-0059,collected,complete
+WS-0060,collected,PARTIAL: upload limit reached
+WS-0061,collected,complete
+WS-0062,collected,complete
+WS-0063,collected,complete
+WS-0065,collected,complete
+WS-0067,collected,complete
+WS-0068,collected,complete
+WS-0070,collected,complete
+WS-0071,collected,complete
+WS-0074,collected,complete
+WS-0076,collected,complete
+WS-0077,collected,complete
+WS-0078,collected,complete
+WS-0079,collected,complete
+WS-0080,collected,complete
+WS-0081,collected,complete
+WS-0082,collected,complete
+WS-0083,collected,complete
+WS-0084,collected,complete
+WS-0085,collected,complete
+WS-0086,collected,complete
+WS-0087,collected,complete
+WS-0090,collected,complete
+WS-0091,collected,complete
+WS-0092,collected,PARTIAL: upload limit reached
+WS-0093,collected,complete
+WS-0096,collected,complete
+WS-0101,collected,complete
+WS-0104,collected,complete
+WS-0105,collected,PARTIAL: upload limit reached
+WS-0107,collected,complete
+WS-0110,collected,complete
+WS-0111,collected,complete
+WS-0112,collected,complete
+WS-0113,collected,complete
+WS-0114,collected,complete
+WS-0115,collected,complete
+WS-0117,collected,complete
+WS-0118,collected,PARTIAL: upload limit reached
+WS-0119,collected,complete
+WS-0120,collected,complete
+WS-0121,collected,complete
+WS-0122,collected,complete
+WS-0124,collected,complete
+WS-0126,collected,complete
+WS-0127,collected,complete
+WS-0128,collected,complete
+WS-0133,collected,complete
+WS-0134,collected,complete
+WS-0135,collected,complete
+WS-0136,collected,complete
+WS-0137,collected,complete
+WS-0138,collected,complete
+WS-0140,collected,complete
+WS-0141,collected,complete
+WS-0142,collected,complete
+WS-0143,collected,PARTIAL: upload limit reached
+WS-0144,collected,PARTIAL: upload limit reached
+WS-0145,collected,complete
+WS-0146,collected,complete
+WS-0148,collected,complete
+WS-0149,collected,complete
+WS-0151,collected,complete
+WS-0153,collected,complete
+WS-0154,collected,complete
+WS-0155,collected,complete
+WS-0157,collected,complete
+WS-0158,collected,complete
+WS-0160,collected,complete
+WS-0162,collected,complete
+WS-0163,collected,complete
+WS-0164,collected,complete
+WS-0165,collected,complete
+WS-0166,collected,complete
+WS-0167,collected,complete
+WS-0168,collected,complete
+WS-0169,collected,complete
+WS-0173,collected,complete
+WS-0174,collected,complete
+WS-0175,collected,complete
+WS-0176,collected,complete
+WS-0177,collected,complete
+WS-0178,collected,complete
+WS-0179,collected,complete
+WS-0180,collected,complete
+WS-0181,collected,complete
+WS-0182,collected,complete
+WS-0183,collected,complete
+WS-0185,collected,complete
+WS-0186,collected,complete
+WS-0187,collected,complete
+WS-0188,collected,complete
+WS-0189,collected,complete
+WS-0190,collected,complete
+WS-0191,collected,complete
+WS-0192,collected,complete
+WS-0193,collected,complete
+WS-0194,collected,complete
+WS-0196,collected,complete
+WS-0197,collected,complete
+WS-0201,collected,complete
+WS-0202,collected,complete
+WS-0203,collected,complete
+WS-0204,collected,PARTIAL: upload limit reached
+WS-0206,collected,complete
+WS-0208,collected,complete
+WS-0209,collected,complete
+WS-0210,collected,complete
+WS-0212,collected,complete
+WS-0213,collected,complete
+WS-0215,collected,complete
+WS-0216,collected,complete
+WS-0217,collected,complete
+WS-0218,collected,complete
+WS-0219,collected,complete
+WS-0220,collected,complete
+WS-0221,collected,complete
+WS-0222,collected,complete
+WS-0223,collected,complete
+WS-0224,collected,complete
+WS-0225,collected,complete
+WS-0227,collected,complete
+WS-0228,collected,complete
+WS-0229,collected,complete
+WS-0230,collected,complete
+WS-0231,collected,complete
+WS-0232,collected,complete
+WS-0234,collected,complete
+WS-0236,collected,complete
+WS-0237,collected,complete
+WS-0238,collected,complete
+WS-0240,collected,complete
+WS-0241,collected,complete
+WS-0242,collected,complete
+WS-0244,collected,complete
+WS-0245,collected,complete
+WS-0246,collected,complete
+WS-0247,collected,complete
+WS-0249,collected,complete
+WS-0250,collected,complete
+WS-0251,collected,complete
+WS-0252,collected,complete
+WS-0253,collected,PARTIAL: upload limit reached
+WS-0254,collected,complete
+WS-0256,collected,complete
+WS-0257,collected,complete
+WS-0259,collected,complete
+WS-0260,collected,complete
+WS-0261,collected,complete
+WS-0262,collected,complete
+WS-0263,collected,complete
+WS-0264,collected,complete
+WS-0265,collected,complete
+WS-0266,collected,complete
+WS-0268,collected,complete
+WS-0269,collected,complete
+WS-0270,collected,complete
+WS-0271,collected,complete
+WS-0274,collected,complete
+WS-0275,collected,complete
+WS-0276,collected,complete
+WS-0277,collected,PARTIAL: upload limit reached
+WS-0278,collected,complete
+WS-0279,collected,complete
+WS-0281,collected,complete
+WS-0282,collected,complete
+WS-0283,collected,complete
+WS-0284,collected,complete
+WS-0285,collected,complete
+WS-0286,collected,complete
+WS-0287,collected,complete
+WS-0288,collected,complete
+WS-0290,collected,complete
+WS-0291,collected,complete
+WS-0292,collected,complete
+WS-0295,collected,PARTIAL: upload limit reached
+WS-0297,collected,complete
+WS-0298,collected,complete
+WS-0300,collected,complete
+WS-0301,collected,complete
+WS-0302,collected,complete
+WS-0305,collected,complete
+WS-0307,collected,complete
+WS-0308,collected,complete
+WS-0309,collected,complete
+WS-0310,collected,complete
+WS-0311,collected,complete
+WS-0312,collected,PARTIAL: upload limit reached
+WS-0316,collected,complete
+WS-0317,collected,complete
+WS-0318,collected,complete
+WS-0319,collected,complete
+WS-0320,collected,complete
+WS-0321,collected,complete
+WS-0322,collected,complete
+WS-0323,collected,complete
+WS-0325,collected,complete
+WS-0326,collected,complete
+WS-0328,collected,complete
+WS-0329,collected,complete
+WS-0331,collected,complete
+WS-0332,collected,complete
+WS-0333,collected,complete
+WS-0334,collected,complete
+WS-0336,collected,complete
+WS-0340,collected,complete
+WS-0341,collected,complete
+WS-0342,collected,complete
+WS-0343,collected,complete
+WS-0346,collected,complete
+WS-0347,collected,complete
+WS-0348,collected,PARTIAL: upload limit reached
+WS-0349,collected,complete
+WS-0350,collected,complete
+SRV-ID01,failed,disk full
+SRV-ID06,failed,blocked by endpoint protection
+SRV-APP22,failed,disk full
+SRV-GEN008,failed,timeout
+SRV-GEN012,failed,blocked by endpoint protection
+SRV-GEN013,failed,blocked by endpoint protection
+SRV-GEN016,failed,client offline mid-collection
+SRV-GEN023,failed,blocked by endpoint protection
+SRV-GEN025,failed,client offline mid-collection
+SRV-GEN034,failed,client offline mid-collection
+SRV-GEN036,failed,disk full
+SRV-GEN041,failed,disk full
+SRV-GEN042,failed,client offline mid-collection
+SRV-GEN050,failed,client offline mid-collection
+SRV-GEN054,failed,disk full
+WS-ADM001,failed,client offline mid-collection
+WS-ADM008,failed,timeout
+WS-ADM013,failed,disk full
+WS-ADM019,failed,client offline mid-collection
+WS-ADM039,failed,timeout
+WS-0007,failed,timeout
+WS-0025,failed,client offline mid-collection
+WS-0031,failed,client offline mid-collection
+WS-0035,failed,disk full
+WS-0038,failed,timeout
+WS-0040,failed,timeout
+WS-0043,failed,blocked by endpoint protection
+WS-0044,failed,timeout
+WS-0048,failed,timeout
+WS-0049,failed,client offline mid-collection
+WS-0052,failed,blocked by endpoint protection
+WS-0064,failed,blocked by endpoint protection
+WS-0066,failed,disk full
+WS-0069,failed,client offline mid-collection
+WS-0072,failed,disk full
+WS-0073,failed,disk full
+WS-0075,failed,blocked by endpoint protection
+WS-0088,failed,blocked by endpoint protection
+WS-0089,failed,timeout
+WS-0094,failed,disk full
+WS-0095,failed,timeout
+WS-0097,failed,disk full
+WS-0098,failed,blocked by endpoint protection
+WS-0102,failed,blocked by endpoint protection
+WS-0103,failed,client offline mid-collection
+WS-0108,failed,blocked by endpoint protection
+WS-0109,failed,disk full
+WS-0123,failed,disk full
+WS-0125,failed,disk full
+WS-0129,failed,blocked by endpoint protection
+WS-0147,failed,client offline mid-collection
+WS-0152,failed,timeout
+WS-0159,failed,blocked by endpoint protection
+WS-0161,failed,disk full
+WS-0170,failed,blocked by endpoint protection
+WS-0171,failed,timeout
+WS-0172,failed,blocked by endpoint protection
+WS-0195,failed,client offline mid-collection
+WS-0198,failed,blocked by endpoint protection
+WS-0199,failed,blocked by endpoint protection
+WS-0205,failed,client offline mid-collection
+WS-0207,failed,timeout
+WS-0214,failed,disk full
+WS-0226,failed,timeout
+WS-0233,failed,timeout
+WS-0235,failed,timeout
+WS-0243,failed,timeout
+WS-0248,failed,client offline mid-collection
+WS-0255,failed,client offline mid-collection
+WS-0258,failed,blocked by endpoint protection
+WS-0267,failed,client offline mid-collection
+WS-0272,failed,timeout
+WS-0273,failed,timeout
+WS-0280,failed,blocked by endpoint protection
+WS-0289,failed,disk full
+WS-0293,failed,timeout
+WS-0294,failed,client offline mid-collection
+WS-0296,failed,disk full
+WS-0304,failed,timeout
+WS-0306,failed,timeout
+WS-0313,failed,disk full
+WS-0315,failed,blocked by endpoint protection
+WS-0324,failed,blocked by endpoint protection
+WS-0327,failed,disk full
+WS-0330,failed,client offline mid-collection
+WS-0335,failed,disk full
+WS-0338,failed,disk full
+WS-0339,failed,disk full
+WS-0344,failed,blocked by endpoint protection
+WS-0345,failed,disk full

@@ -1,0 +1,22 @@
+title: Lab - script interpreter writes a script into a Startup folder
+id: 6f2b1a52-9d0e-4a4e-9c38-2d6a3b7e9a09
+status: experimental
+description: Lab rule. Behaviour shared by the DS-09 simulators.
+author: DS-09 lab
+date: 2027-03-11
+logsource:
+    category: file_event
+detection:
+    selection:
+        Image|contains: 'python'
+        TargetFilename|contains: '/Startup/'
+        TargetFilename|endswith:
+            - '.cmd'
+            - '.vbs'
+            - '.ps1'
+    filter_approved:
+        TargetFilename|endswith: '/Startup/ApprovedChat.cmd'
+    condition: selection and not filter_approved
+falsepositives:
+    - Software that registers its own startup script
+level: medium

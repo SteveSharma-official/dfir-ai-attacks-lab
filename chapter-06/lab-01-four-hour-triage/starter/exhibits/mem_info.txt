@@ -1,0 +1,2 @@
+# tool: Volatility 3 | version: 2.28.2
+Image FS02_mem.raw  Windows Server 2022  capture 2027-03-07 21:22:10 to 21:31:48 UTC (host clock)

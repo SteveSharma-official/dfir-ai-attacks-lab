@@ -1,0 +1,14 @@
+# One record for each finding or draft that an AI system helped to produce.
+finding_id:
+task:
+provider_and_model:
+model_version:
+run_utc:
+prompt_file_sha256:
+evidence_shared:         # what left your control, and who approved it
+output_file_sha256:
+checked_against:         # exhibit references, not the AI's own summary
+errors_found:
+reviewer:
+reviewed_utc:
+decision:                # accepted, corrected or rejected

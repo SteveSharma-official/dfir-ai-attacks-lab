@@ -1,0 +1,8 @@
+# Everything the 18 core labs need. Each lab folder also lists only what it uses.
+PyYAML==6.0.5
+duckdb==2.0.1
+pySigma==2.6.0
+pySigma-backend-sqlite==2.4.0
+yara-x==1.25.0
+tzdata
+pytest==8.4.2

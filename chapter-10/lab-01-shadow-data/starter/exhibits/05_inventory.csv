@@ -1,0 +1,27 @@
+obj,object_key,people,version_date,description
+01,sample/patients_preprod/part-001,8834,2025-03-18,patients_preprod export
+02,sample/patients_preprod/part-002,8834,2025-03-18,patients_preprod export
+03,sample/patients_preprod/part-003,8834,2025-03-18,patients_preprod export
+04,sample/patients_preprod/part-004,8834,2025-03-18,patients_preprod export
+05,sample/patients_preprod/part-005,8834,2025-03-18,patients_preprod export
+06,sample/patients_preprod/part-006,8834,2025-03-18,patients_preprod export
+07,sample/patients_preprod/part-007,8834,2025-03-18,patients_preprod export
+08,sample/patients_preprod/part-008,8834,2025-03-18,patients_preprod export
+09,sample/patients_preprod/part-009,8833,2025-03-18,patients_preprod export
+10,sample/patients_preprod/part-010,8833,2025-03-18,patients_preprod export
+11,sample/patients_preprod/part-011,8833,2025-03-18,patients_preprod export
+12,sample/patients_preprod/part-012,8833,2025-03-18,patients_preprod export
+13,sample/patients_preprod/part-013,8833,2025-03-18,patients_preprod export
+14,sample/patients_preprod/part-014,8833,2025-03-18,patients_preprod export
+15,sample/patients_preprod/part-015,8833,2025-03-18,patients_preprod export
+16,sample/patients_preprod/part-016,8833,2025-03-18,patients_preprod export
+17,sample/patients_preprod/part-017,8833,2025-03-18,patients_preprod export
+18,sample/patients_preprod/part-018,8833,2025-03-18,patients_preprod export
+19,sample/patients_preprod/part-019,8833,2025-03-18,patients_preprod export
+20,sample/patients_preprod/part-020,8833,2025-03-18,patients_preprod export
+21,sample/patients_preprod/part-021,8833,2025-03-18,patients_preprod export
+22,sample/patients_preprod/part-022,8833,2025-03-18,patients_preprod export
+23,sample/patients_preprod/part-023,8833,2025-03-18,patients_preprod export
+24,sample/patients_preprod/part-024,8833,2025-03-18,patients_preprod export
+25,sample/preview.csv,2000,2025-03-18,"first 2,000 rows of part-001"
+26,reports/activity_summary.csv,0,2027-03-01,"monthly totals, no patient rows"

@@ -1,0 +1,53 @@
+{
+ "fs02_offset_seconds": {
+  "value": 420,
+  "state": "Corroborated",
+  "evidence": [
+   "FS02/security.csv",
+   "FW01/flows.csv"
+  ]
+ },
+ "task_created_aedt": {
+  "value": "02:38:02",
+  "state": "Corroborated",
+  "evidence": [
+   "FS02/security.csv",
+   "PRE01/security.csv"
+  ]
+ },
+ "gb_sent_out": {
+  "value": 2.17,
+  "state": "Recorded",
+  "evidence": [
+   "FW01/flows.csv"
+  ]
+ },
+ "extract_records_read": {
+  "value": null,
+  "state": "Unknown",
+  "evidence": [
+   "FS02/security.csv"
+  ]
+ },
+ "proxy_covers_window": {
+  "value": false,
+  "state": "Unknown",
+  "evidence": [
+   "PXY01/proxy.csv"
+  ]
+ },
+ "gaps": [
+  {
+   "source": "FS02 object access",
+   "from": "02:47:00",
+   "to": "02:58:00",
+   "effect": "reads not recorded"
+  },
+  {
+   "source": "PXY01 proxy",
+   "from": "about 03:14",
+   "to": "about 03:26",
+   "effect": "tunnel records missing"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "dataset": "DS-13",
+  "files": {
+    "01_provider_trace_external.jsonl": "5025cab164a77c1353728c13c92fcd6c6a99e6b70b7c6f39ea7f1a6e9d0e0c0b",
+    "02_rosterai_transcript.jsonl": "aa68a19fa16c2674f9ca0ca0516a2c1d66d66ef89655350030f245a0516dc8ec",
+    "03_mcp_gateway_log.csv": "3ad6e8bf786c7c5fd368e89662cc37af463616a535f33e17baf04065144b9fa5",
+    "04_pre01_host_events.csv": "b20a7bff13e475c3de74ad2873abe5ec31e0bac7ea6f025726e555bc0802dfbc",
+    "05_file_listing.csv": "4cd76183ecfec21c18d3ec4bc3d0dd4b313c41bea1c8be1cf46727b1ee43a150",
+    "06_identity_signins.csv": "84c363758110338ae69c18621332a6d70c178267c572819bd5e68e8a69718adf",
+    "07_supplier_handover_note.md": "22d861adb0844881c896039ce0cc8d595a0b4bf6fb2622c57f8893771e5da705",
+    "08_rosterai_memory.json": "286e0f6b3155d50fab06c3727858673fd64e19abdd7bb2369d6411067f16c876",
+    "09_provider_letter.txt": "4decba8ddeca42db1b8639d9e21d2839a48c0cb8dd8e231de5e1ce22927e9fdd",
+    "10_rosterai_config.json": "e195c554dcf445d8f561f5248d337ad902494020dd4f516b7736753e8f5e9a39"
+  }
+}
